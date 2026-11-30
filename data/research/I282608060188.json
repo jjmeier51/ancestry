@@ -1,8 +1,8 @@
 {
   "id": "I282608060188",
   "link": {
-    "confidence": "confirmed",
-    "note": "Baptism (FreeREG Tharston register), 1637 passenger list and Hingham records confirmed (Round 3). As John's ancestor, depends on the probable James→John link."
+    "confidence": "probable",
+    "note": "Baptism (FreeREG Tharston register), 1637 passenger list and Hingham records confirmed (Round 3). As John's ancestor, depends on the probable James→John link. Their own place in the family is documented, but the link to John runs through Bull Smith's line and Keturah Tuttle's parentage (about 80%), so it is probable, not confirmed (capped 30 Nov 2026)."
   },
   "birth": {
     "date": "1612-06-28",
@@ -57,7 +57,8 @@
     "C. E. Banks, Planters of the Commonwealth p. 183, https://archive.org/details/plantersofcommon00bank/page/182/mode/2up",
     "Akerly (1898)",
     "McCurdy p16172",
-    "Uploaded deep-dive report corrections table"
+    "Uploaded deep-dive report corrections table",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)"
   ],
   "openQuestions": [
     "Planting lot 1635 vs arrival 1637 — reconcile."
@@ -91,6 +92,10 @@
     {
       "date": "2026-10-08",
       "note": "About text rewritten as narrative; the earlier research-note text is kept under Evidence notes."
+    },
+    {
+      "date": "2026-11-30",
+      "note": "Confidence changed from confirmed to probable: the badge rates the link to John, which depends on Keturah Tuttle being the daughter of John Tuthill and Temperance Smith."
     }
   ],
   "media": [

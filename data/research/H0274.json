@@ -1,18 +1,20 @@
 {
   "id": "H0274",
   "link": {
-    "confidence": "confirmed",
-    "note": "Pelletreau App. p. 478; Wood."
+    "confidence": "probable",
+    "note": "Pelletreau App. p. 478; Wood. Their own place in the family is documented, but the link to John runs through Bull Smith's line and Keturah Tuttle's parentage (about 80%), so it is probable, not confirmed (capped 30 Nov 2026)."
   },
   "sex": "M",
   "tags": [],
   "summary": "Builder of the Joshua Smith House at Hauppauge, home to four generations of his family; John's 2nd cousin 9 times removed.",
-  "bio": "Joshua Smith (1732–1814) built the Joshua Smith House at Hauppauge. Accounts of its date differ: one puts it about 1769, not far west of Thomas Wheeler's at the old store and post-office corner, while a family scrapbook dates the salt-box house to about 1761 or possibly earlier, the year of Joshua's marriage in October 1761. Four generations of the family lived there: Joshua himself, Judge Joshua Smith II, Senator Joshua B. Smith and Ellen. The house was remodeled in 1819 and demolished in 1960; the woodwork of its hall is now preserved at the Henry Francis duPont Winterthur Museum. He is John's 2nd cousin 9 times removed.",
+  "bio": "Joshua Smith (1732–1814) built the Joshua Smith House at Hauppauge. Accounts of its date differ: one puts it about 1769, not far west of Thomas Wheeler's at the old store and post-office corner, while a family scrapbook dates the salt-box house to about 1761 or possibly earlier, the year of Joshua's marriage in October 1761. It was one of only two houses the Smiths built at Hauppauge, and the road to it is still called Joshua's Path. Four generations of the family lived there: Joshua himself, Judge Joshua Smith II, Senator Joshua B. Smith and Ellen. The house was remodeled in 1819 and demolished in 1960; the woodwork of its hall is now preserved at the Henry Francis duPont Winterthur Museum. He is John's 2nd cousin 9 times removed.",
   "sources": [
     "Wood (1920) pp. 25–26",
     "Rockwell scrapbook (1968)",
     "Pelletreau (1898) p. 236 note; App. p. 478",
-    "Drive photo caption (Joshua Smith house)"
+    "Drive photo caption (Joshua Smith house)",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)",
+    "Simeon Wood, A History of Hauppauge, Long Island (1920), pp. 9–28, 46: https://archive.org/details/historyofhauppau00wood_0"
   ],
   "handoff": {
     "section": "3.4 Colonial Long Island, New England and English lines",
@@ -39,6 +41,14 @@
     {
       "date": "2026-10-08",
       "note": "About text rewritten as narrative; the earlier research-note text is kept under Evidence notes."
+    },
+    {
+      "date": "2026-11-30",
+      "note": "Confidence changed from confirmed to probable: the badge rates the link to John, which depends on Keturah Tuttle being the daughter of John Tuthill and Temperance Smith."
+    },
+    {
+      "date": "2026-11-30",
+      "note": "Added Joshua's Path and the two-Smith-houses detail (Wood pp. 15, 25–26)."
     }
   ],
   "researchNotes": "Wood: house built 'about 1769, not far west of Thomas Wheeler's' (the old store/post office corner); the 1968 Rockwell scrapbook dates it 'circa 1761 or possibly earlier', a salt-box; he married in October 1761 (Pelletreau App. p. 478). A photo caption in John's Drive: 'built c. 1761, remodeled in 1819, demolished in 1960. Hall woodwork now at the Henry Francis duPont Winterthur Museum'. Four generations lived there: Joshua I, Judge Joshua II, Sen. Joshua B., Ellen. No Find a Grave memorial found for him."

@@ -1,8 +1,8 @@
 {
   "id": "H0277",
   "link": {
-    "confidence": "confirmed",
-    "note": "Pelletreau App. pp. 472, 475."
+    "confidence": "probable",
+    "note": "Pelletreau App. pp. 472, 475. Their own place in the family is documented, but the link to John runs through Bull Smith's line and Keturah Tuttle's parentage (about 80%), so it is probable, not confirmed (capped 30 Nov 2026)."
   },
   "sex": "F",
   "aka": [
@@ -12,7 +12,8 @@
   "summary": "Granddaughter of Job Smith, widow of Ebenezer Smith and wife of Zephaniah Platt; John's 1st cousin 9 times removed.",
   "sources": [
     "Pelletreau (1898) App. pp. 472, 475",
-    "[R4-S1] W. S. Pelletreau (ed.), Records of the Town of Smithtown (1898), Google scan (archive.org full text; used where the other scan's OCR drops text), App. pp. 465-466 (secondary) https://archive.org/details/recordstownsmit00pellgoog"
+    "[R4-S1] W. S. Pelletreau (ed.), Records of the Town of Smithtown (1898), Google scan (archive.org full text; used where the other scan's OCR drops text), App. pp. 465-466 (secondary) https://archive.org/details/recordstownsmit00pellgoog",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)"
   ],
   "handoff": {
     "section": "3.4 Colonial Long Island, New England and English lines",
@@ -35,6 +36,10 @@
     {
       "date": "2026-10-08",
       "note": "About text rewritten as narrative; the earlier research-note text is kept under Evidence notes."
+    },
+    {
+      "date": "2026-11-30",
+      "note": "Confidence changed from confirmed to probable: the badge rates the link to John, which depends on Keturah Tuttle being the daughter of John Tuthill and Temperance Smith."
     }
   ],
   "death": {

@@ -1,13 +1,13 @@
 {
   "id": "H0280",
   "link": {
-    "confidence": "confirmed",
-    "note": "Wood; Patch; Rockwell."
+    "confidence": "probable",
+    "note": "Wood; Patch; Rockwell. Their own place in the family is documented, but the link to John runs through Bull Smith's line and Keturah Tuttle's parentage (about 80%), so it is probable, not confirmed (capped 30 Nov 2026)."
   },
   "sex": "M",
   "tags": [],
   "summary": "Smithtown descendant of Bull Smith who built a house at Hauppauge in 1790 and later moved to Commack; John's 3rd cousin 8 times removed.",
-  "bio": "Caleb Smith, the second of that name in his line, was born on 22 September 1762, a descendant of Bull Smith through Daniel Smith, Daniel 2d and the elder Caleb, which makes him John's 3rd cousin 8 times removed. In 1790 he built a house in Hauppauge, reported to have stood at Veterans Highway and Old Willets Path, where the Suffolk County Police Fourth Precinct is today. He married Elizabeth, daughter of Aaron Smith 2d, in 1795, and in 1798 he was a partner in a mill. Elizabeth was presumably a granddaughter of the Aaron Smith who was a son of Job Smith, which would make the children John's cousins through that line as well.\n\nIn 1819 Caleb moved to Commack, giving the Hauppauge house to his daughter Sarah when she married Maj. Ebenezer Smith. He died on 5 December 1831.",
+  "bio": "Caleb Smith, the second of that name in his line, was born on 22 September 1762, a descendant of Bull Smith through Daniel Smith, Daniel 2d and the elder Caleb, which makes him John's 3rd cousin 8 times removed. In 1790 he built a house in Hauppauge, reported to have stood at Veterans Highway and Old Willets Path, where the Suffolk County Police Fourth Precinct is today. He married Elizabeth, daughter of Aaron Smith 2d, in 1795, and in 1798 he joined Joshua Smith II and Isaac Blydenburgh in damming the headwaters of the Nissequogue to build the New Mills, whose pond is now in Blydenburgh County Park. Elizabeth was presumably a granddaughter of the Aaron Smith who was a son of Job Smith, which would make the children John's cousins through that line as well.\n\nIn 1819 Caleb moved to Commack, giving the Hauppauge house to his daughter Sarah when she married Maj. Ebenezer Smith. He died on 5 December 1831.",
   "residences": [
     {
       "date": "1790",
@@ -22,7 +22,9 @@
     "Patch, https://patch.com/new-york/commack/commack-history-caleb-smith-ii",
     "Rockwell scrapbook",
     "Wood (1920) p. 26",
-    "[R4-S1] W. S. Pelletreau (ed.), Records of the Town of Smithtown (1898), Appendix (archive.org full text, scans recordsoftownofs00smitrich and recordstownsmit00pellgoog), App. p. 477 (secondary) https://archive.org/details/recordsoftownofs00smitrich"
+    "[R4-S1] W. S. Pelletreau (ed.), Records of the Town of Smithtown (1898), Appendix (archive.org full text, scans recordsoftownofs00smitrich and recordstownsmit00pellgoog), App. p. 477 (secondary) https://archive.org/details/recordsoftownofs00smitrich",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)",
+    "Simeon Wood, A History of Hauppauge, Long Island (1920), pp. 9–28, 46: https://archive.org/details/historyofhauppau00wood_0"
   ],
   "handoff": {
     "section": "3.4 Colonial Long Island, New England and English lines",
@@ -45,6 +47,10 @@
     {
       "date": "2026-10-08",
       "note": "About text rewritten as narrative; the earlier research-note text is kept under Evidence notes."
+    },
+    {
+      "date": "2026-11-30",
+      "note": "Confidence changed from confirmed to probable: the badge rates the link to John, which depends on Keturah Tuttle being the daughter of John Tuthill and Temperance Smith."
     }
   ],
   "birth": {

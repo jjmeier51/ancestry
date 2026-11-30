@@ -1,8 +1,8 @@
 {
   "id": "H0278",
   "link": {
-    "confidence": "confirmed",
-    "note": "Pelletreau App. pp. 465 and 475 state her marriage twice."
+    "confidence": "probable",
+    "note": "Pelletreau App. pp. 465 and 475 state her marriage twice. Their own place in the family is documented, but the link to John runs through Bull Smith's line and Keturah Tuttle's parentage (about 80%), so it is probable, not confirmed (capped 30 Nov 2026)."
   },
   "sex": "F",
   "aka": [
@@ -13,7 +13,8 @@
   "bio": "Temperance Smith descended from Job Smith through Job Smith 2d and his daughter Anna, which makes her John's 2nd cousin 8 times removed. She married Jonas Platt, who was also her stepbrother: her widowed mother Anna had married Jonas's father, Zephaniah Platt. Jonas died in 1775 aged 44, and Temperance lived on as his widow until her own death on 12 March 1813. Their children included Col. Richard Platt. She is a different woman from John's ancestor Temperance Tuttle, who shared her first name.",
   "sources": [
     "Pelletreau (1898) App. pp. 465, 475",
-    "Uploaded Hauppauge report"
+    "Uploaded Hauppauge report",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)"
   ],
   "handoff": {
     "section": "3.4 Colonial Long Island, New England and English lines",
@@ -40,6 +41,10 @@
     {
       "date": "2026-10-08",
       "note": "About text rewritten as narrative; the earlier research-note text is kept under Evidence notes."
+    },
+    {
+      "date": "2026-11-30",
+      "note": "Confidence changed from confirmed to probable: the badge rates the link to John, which depends on Keturah Tuttle being the daughter of John Tuthill and Temperance Smith."
     }
   ],
   "researchNotes": "Married Jonas Platt, her stepbrother (her widowed mother Anna married Jonas's father Zephaniah Platt). Jonas died in 1775 aged 44; she died 12 Mar 1813 his widow. Children included Col. Richard Platt."

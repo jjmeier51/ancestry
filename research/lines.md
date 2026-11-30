@@ -1158,3 +1158,20 @@ Stanford White's heirs: Pelletreau (1898) gives Ebenezer Smith b. 20 Feb 1712, m
 
 Records that would settle the Keturah step: Lotta Vail's papers; Orange Co. deeds 1755–1810 (Liber H p. 214, Liber T p. 473); Benjamin Tuthill's will (Liber D p. 67); Yale's Daggett papers; Suffolk deeds Libers C–G; Austin Smith's Loyalist claim.
 
+## Hauppauge founders and John (November 2026)
+
+| Founder | Role | Relationship to John | Status |
+| --- | --- | --- | --- |
+| Richard "Bull" Smith & Sarah Hammond | Smithtown patentee (north side) | 10th-great-grandparents | Probable (~70–75%) |
+| Daniel Smith (d. by 1715), son of Bull | His share became the Hauppauge estate | Brother of 9th-great-grandfather Job | Probable |
+| Daniel Smith 2d (1691–1763) | Drew the Hauppauge land in 1736 | 1C10R | Probable |
+| Caleb Smith I, Joshua Smith I | The only two Smith houses | 2C9R | Probable |
+| Judge Joshua Smith II, Sen. Joshua B. Smith | Church land 1806; last master of the estate | 3C7R | Probable |
+| Caleb Smith II | 1798 New Mills partner | 3C8R | Probable |
+| Thomas (1710–1783) & Timothy (1713–1784) Wheeler | First residents; place first called "Wheeler's" | None by blood; great-aunt Mary Wheeler probably m. Joshua Horton, brother of 10th-great-grandmother Sarah Horton | In-law only |
+| Joseph Blydenburgh 3d and the Hauppauge Blydenburghs | Second founding family | None (second wife's line) | Resolved |
+| Isaac Blydenburgh | 1798 mill partner | 4C7R via Deborah Smith Blydenburgh | Probable |
+| William Nicoll (1657–1723) | Islip patent, Hauppauge's landlord | None by blood; his Nicoll descendants are cousins via Woodhull | — |
+
+Source: `research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md` (Wood 1920; Pelletreau 1898). Story `S205`.
+

@@ -1,15 +1,16 @@
 {
   "id": "H0266",
   "link": {
-    "confidence": "confirmed",
-    "note": "His will names 'my father, James Tuthill'."
+    "confidence": "probable",
+    "note": "His will names 'my father, James Tuthill'. Their own place in the family is documented, but the link to John runs through Bull Smith's line and Keturah Tuttle's parentage (about 80%), so it is probable, not confirmed (capped 30 Nov 2026)."
   },
   "sex": "M",
   "tags": [],
   "summary": "Brother of Capt. John Tuttle and John's 7th-great-grand-uncle; he died young at New Windsor, New York, about 1756, leaving five children.",
   "bio": "James Tuthill was a brother of Capt. John Tuttle, which makes him John's 7th-great-grand-uncle. He made his will at New Windsor in Ulster (now Orange) County, New York, on 17 March 1756, naming as executors 'my father, James Tuthill, and Selah Strong, both of Orange County', a clause that shows the elder James Tuthill had by then settled in Orange County. He died young, between 1756 and 1757, leaving five children.",
   "sources": [
-    "Abstracts of Wills, NYHS vol. V, Liber 20 p. 25, https://archive.org/details/abstractswillso04kellgoog"
+    "Abstracts of Wills, NYHS vol. V, Liber 20 p. 25, https://archive.org/details/abstractswillso04kellgoog",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)"
   ],
   "handoff": {
     "section": "3.4 Colonial Long Island, New England and English lines",
@@ -36,6 +37,10 @@
     {
       "date": "2026-10-08",
       "note": "About text rewritten as narrative; the earlier research-note text is kept under Evidence notes."
+    },
+    {
+      "date": "2026-11-30",
+      "note": "Confidence changed from confirmed to probable: the badge rates the link to John, which depends on Keturah Tuttle being the daughter of John Tuthill and Temperance Smith."
     }
   ],
   "media": [

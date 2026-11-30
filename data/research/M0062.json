@@ -1,14 +1,16 @@
 {
   "id": "M0062",
   "link": {
-    "confidence": "possible",
-    "note": "Added by round-4 research (2026-10-08) from records; relationship: cousin of I282608065309 (probable)."
+    "confidence": "probable",
+    "note": "Probable 4th cousin 7 times removed through Deborah (Smith) Blydenburgh, Bull Smith's granddaughter: the Blydenburgh genealogy and Wood (1920) place the Smithtown Branch line (Richard Blydenburgh 1st, Benjamin) under Joseph 1st and Deborah Smith. Upgraded from possible on 30 Nov 2026 per the Hauppauge founders report; like every Smith cousin it depends on Keturah's parentage."
   },
   "tags": [],
-  "summary": "Miller of Smithtown and a 1798 partner in the Blydenburgh mill; possibly John's 4th cousin 7 times removed through Bull Smith.",
+  "summary": "Miller of Smithtown and a 1798 partner in the Blydenburgh mill; John's 4th cousin 7 times removed through Bull Smith.",
   "bio": "Isaac Blydenburgh (1775–1858) was a miller of Smithtown and in 1798 a partner in the Blydenburgh mill. The Blydenburgh family genealogy traces him from Joseph Blydenburgh 1st and Deborah Smith, a daughter of Jonathan Smith, the eldest son of Bull Smith, through Richard Blydenburgh 1st (1694–1772) and Benjamin Blydenburgh. If that descent holds, he was John's 4th cousin 7 times removed. Joseph 1st's later children by his second wife, Collosia, including Joseph (1732–1833), were not Smith descendants.",
   "sources": [
-    "[R4-S1] W. S. Pelletreau (ed.), Records of the Town of Smithtown (1898), Appendix (archive.org full text, scans recordsoftownofs00smitrich and recordstownsmit00pellgoog), App. pp. 483-486 (secondary) https://archive.org/details/recordsoftownofs00smitrich"
+    "[R4-S1] W. S. Pelletreau (ed.), Records of the Town of Smithtown (1898), Appendix (archive.org full text, scans recordsoftownofs00smitrich and recordstownsmit00pellgoog), App. pp. 483-486 (secondary) https://archive.org/details/recordsoftownofs00smitrich",
+    "Simeon Wood, A History of Hauppauge, Long Island (1920), pp. 9–28, 46: https://archive.org/details/historyofhauppau00wood_0",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)"
   ],
   "manual": true,
   "researchLog": [
@@ -19,6 +21,10 @@
     {
       "date": "2026-10-08",
       "note": "About text rewritten as narrative; the earlier research-note text is kept under Evidence notes."
+    },
+    {
+      "date": "2026-11-30",
+      "note": "Confidence possible → probable (Hauppauge founders report, Wood 1920)."
     }
   ],
   "researchNotes": "Miller of Smithtown, a 1798 partner in the Blydenburgh mill. Pelletreau's Blydenburgh genealogy traces him from Joseph Blydenburgh 1st and Deborah Smith (daughter of Jonathan, eldest son of Bull Smith) through Richard Blydenburgh 1st (1694-1772) and Benjamin. Path from Bull Smith: Jonathan -> Deborah -> Richard 1st -> Benjamin -> Isaac, 5 generations: 4th cousin 7 times removed. (Joseph 1st's later children by his second wife 'Collosia', including Joseph 1732-1833, are not Smith descendants.)"
