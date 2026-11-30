@@ -1,8 +1,8 @@
 {
   "id": "I282608055977",
   "link": {
-    "confidence": "confirmed",
-    "note": "Round 1 labelled him confirmed; Mehitable is his daughter by his second wife (Hayes 1878; WikiTree Wells-639). As John's ancestor he depends on the probable James Tuthill→John link. English origin unknown; the Norwich prebendary parentage is disproven."
+    "confidence": "probable",
+    "note": "Round 1 labelled him confirmed; Mehitable is his daughter by his second wife (Hayes 1878; WikiTree Wells-639). As John's ancestor he depends on the probable James Tuthill→John link. English origin unknown; the Norwich prebendary parentage is disproven. Their own place in the family is documented, but the link to John runs through Bull Smith's line and Keturah Tuttle's parentage (about 80%), so it is probable, not confirmed (capped 30 Nov 2026)."
   },
   "given": "William",
   "surname": "Wells",
@@ -79,7 +79,8 @@
     "McCurdy p16172",
     "William Wells of Southold (1986), https://archive.org/details/williamwellsofso00well (unread, borrow-only)",
     "Ohio SCW eligibility https://colonialwarsoh.org/membereligib.php; NSDCW https://www.nsdcw.org/eligibility-1",
-    "[R4-S1] J. Wickham Case, ed., Southold Town Records, vol. 1 (1882), pp. 302-303: deed of gift 26 Dec 1678 (recorded 3 Apr 1679) by 'Mary Mapes of Southold ... the relect of William Wells of ye sd Town ... lately desceased, and now wife to Thomas Mapes Junr', who had received all Wells's lands and goods by his deed of gift, to 'my son in law John Yongs, in right of his wife and to Mary Yongs his wife my daughter' (witnesses Thomas Mapes, William Wells); also an entry (Liber page 141, 1677) of meadow had 'of Mary Mapes formerly ye wife of Mr William Wells, in part of pay for teaching her son William his tread' (primary) https://archive.org/details/southoldtownreco0000jwic"
+    "[R4-S1] J. Wickham Case, ed., Southold Town Records, vol. 1 (1882), pp. 302-303: deed of gift 26 Dec 1678 (recorded 3 Apr 1679) by 'Mary Mapes of Southold ... the relect of William Wells of ye sd Town ... lately desceased, and now wife to Thomas Mapes Junr', who had received all Wells's lands and goods by his deed of gift, to 'my son in law John Yongs, in right of his wife and to Mary Yongs his wife my daughter' (witnesses Thomas Mapes, William Wells); also an entry (Liber page 141, 1677) of meadow had 'of Mary Mapes formerly ye wife of Mr William Wells, in part of pay for teaching her son William his tread' (primary) https://archive.org/details/southoldtownreco0000jwic",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)"
   ],
   "mediaKnown": [
     "Tombstone in old Southold burying ground (described, no image in files)",
@@ -127,6 +128,10 @@
     {
       "date": "2026-10-08",
       "note": "About text rewritten as narrative; the earlier research-note text is kept under Evidence notes."
+    },
+    {
+      "date": "2026-11-30",
+      "note": "Confidence changed from confirmed to probable: the badge rates the link to John, which depends on Keturah Tuttle being the daughter of John Tuthill and Temperance Smith."
     }
   ],
   "conflicts": [

@@ -1,0 +1,38 @@
+{
+  "id": "M0160",
+  "manual": true,
+  "link": {
+    "confidence": "probable",
+    "note": "Son of Barnabas Horton of Southold (Horton Genealogy 1876; WikiTree Horton-476). His place as John's 10th-great-grand-uncle depends on the Sarah Horton → Salmon → Browne → Tuthill chain and on Keturah's parentage."
+  },
+  "summary": "Son of Barnabas Horton of Southold, brother of John's 10th-great-grandmother Sarah Horton, and probably the husband of Mary Wheeler, great-aunt of the Wheeler founders of Hauppauge.",
+  "bio": "Joshua Horton was born in 1643, a son of Barnabas Horton, one of the founders of Southold on Long Island, and a brother of Sarah Horton, John's 10th-great-grandmother. He lived at Southold and died in 1729.\n\nAbout 1669 he probably married Mary Wheeler, a daughter of Thomas Wheeler of New Haven and his wife Alice, who had brought her children to Southampton after Thomas's death. Mary's brother John Wheeler became a leading man of East Hampton, and John's grandsons Thomas and Timothy Wheeler were the first settlers of Hauppauge, which was first called \"Wheeler's\" after their houses. The marriage makes the Wheeler founders in-laws of John's Horton ancestors, though not blood relatives.",
+  "researchNotes": "Wood (1920) p. 19 says one of Alice Wheeler's daughters married 'Josiah Horton of Southold'; Barnabas had no son Josiah but did have Joshua (1643–1729), and WikiTree Horton-476 says Joshua 'married Mary Wheeler in about 1669, the daughter of Thomas and Alice Wheeler'. The Horton Genealogy (1876) gives his wife as Mary Tuthill instead. Southold town records or a Horton Bible would settle it.",
+  "birth": {
+    "date": "1643"
+  },
+  "death": {
+    "date": "1729",
+    "place": "Southold, Suffolk County, New York, USA"
+  },
+  "conflicts": [
+    {
+      "field": "wife",
+      "site": "Mary Wheeler, m. c.1669 (WikiTree Horton-476; Wood 1920's 'Josiah Horton')",
+      "found": "Mary Tuthill (Horton Genealogy, 1876)",
+      "assessment": "Unresolved; shown as Mary Wheeler, marked possible."
+    }
+  ],
+  "sources": [
+    "Simeon Wood, A History of Hauppauge, Long Island (1920), pp. 9–28, 46: https://archive.org/details/historyofhauppau00wood_0",
+    "WikiTree Horton-476 (Joshua Horton): https://www.wikitree.com/wiki/Horton-476",
+    "G. F. Horton, Horton Genealogy (1876), Project Gutenberg: https://gutenberg.org/cache/epub/53259/pg53259-images.html",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)"
+  ],
+  "researchLog": [
+    {
+      "date": "2026-11-30",
+      "note": "Added from the Hauppauge founders report as the in-law link to the Wheeler founders."
+    }
+  ]
+}

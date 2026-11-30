@@ -10860,8 +10860,8 @@ window.FAMILY_DATA = {
     }
    ],
    "link": {
-    "confidence": "confirmed",
-    "note": "Round 1 labelled him confirmed; Mehitable is his daughter by his second wife (Hayes 1878; WikiTree Wells-639). As John's ancestor he depends on the probable James Tuthill→John link. English origin unknown; the Norwich prebendary parentage is disproven."
+    "confidence": "probable",
+    "note": "Round 1 labelled him confirmed; Mehitable is his daughter by his second wife (Hayes 1878; WikiTree Wells-639). As John's ancestor he depends on the probable James Tuthill→John link. English origin unknown; the Norwich prebendary parentage is disproven. Their own place in the family is documented, but the link to John runs through Bull Smith's line and Keturah Tuttle's parentage (about 80%), so it is probable, not confirmed (capped 30 Nov 2026)."
    },
    "occupation": "Lawyer; High Sheriff; councillor; justice of the peace",
    "aka": [
@@ -10909,7 +10909,8 @@ window.FAMILY_DATA = {
     "McCurdy p16172",
     "William Wells of Southold (1986), https://archive.org/details/williamwellsofso00well (unread, borrow-only)",
     "Ohio SCW eligibility https://colonialwarsoh.org/membereligib.php; NSDCW https://www.nsdcw.org/eligibility-1",
-    "[R4-S1] J. Wickham Case, ed., Southold Town Records, vol. 1 (1882), pp. 302-303: deed of gift 26 Dec 1678 (recorded 3 Apr 1679) by 'Mary Mapes of Southold ... the relect of William Wells of ye sd Town ... lately desceased, and now wife to Thomas Mapes Junr', who had received all Wells's lands and goods by his deed of gift, to 'my son in law John Yongs, in right of his wife and to Mary Yongs his wife my daughter' (witnesses Thomas Mapes, William Wells); also an entry (Liber page 141, 1677) of meadow had 'of Mary Mapes formerly ye wife of Mr William Wells, in part of pay for teaching her son William his tread' (primary) https://archive.org/details/southoldtownreco0000jwic"
+    "[R4-S1] J. Wickham Case, ed., Southold Town Records, vol. 1 (1882), pp. 302-303: deed of gift 26 Dec 1678 (recorded 3 Apr 1679) by 'Mary Mapes of Southold ... the relect of William Wells of ye sd Town ... lately desceased, and now wife to Thomas Mapes Junr', who had received all Wells's lands and goods by his deed of gift, to 'my son in law John Yongs, in right of his wife and to Mary Yongs his wife my daughter' (witnesses Thomas Mapes, William Wells); also an entry (Liber page 141, 1677) of meadow had 'of Mary Mapes formerly ye wife of Mr William Wells, in part of pay for teaching her son William his tread' (primary) https://archive.org/details/southoldtownreco0000jwic",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)"
    ],
    "mediaKnown": [
     "Tombstone in old Southold burying ground (described, no image in files)",
@@ -10957,6 +10958,10 @@ window.FAMILY_DATA = {
     {
      "date": "2026-10-08",
      "note": "About text rewritten as narrative; the earlier research-note text is kept under Evidence notes."
+    },
+    {
+     "date": "2026-11-30",
+     "note": "Confidence changed from confirmed to probable: the badge rates the link to John, which depends on Keturah Tuttle being the daughter of John Tuthill and Temperance Smith."
     }
    ],
    "conflicts": [
@@ -11301,8 +11306,8 @@ window.FAMILY_DATA = {
     }
    ],
    "link": {
-    "confidence": "confirmed",
-    "note": "Baptism (FreeREG Tharston register), 1637 passenger list and Hingham records confirmed (Round 3). As John's ancestor, depends on the probable James→John link."
+    "confidence": "probable",
+    "note": "Baptism (FreeREG Tharston register), 1637 passenger list and Hingham records confirmed (Round 3). As John's ancestor, depends on the probable James→John link. Their own place in the family is documented, but the link to John runs through Bull Smith's line and Keturah Tuttle's parentage (about 80%), so it is probable, not confirmed (capped 30 Nov 2026)."
    },
    "aka": [
     "Henrye Tutthill"
@@ -11349,7 +11354,8 @@ window.FAMILY_DATA = {
     "C. E. Banks, Planters of the Commonwealth p. 183, https://archive.org/details/plantersofcommon00bank/page/182/mode/2up",
     "Akerly (1898)",
     "McCurdy p16172",
-    "Uploaded deep-dive report corrections table"
+    "Uploaded deep-dive report corrections table",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)"
    ],
    "openQuestions": [
     "Planting lot 1635 vs arrival 1637 — reconcile."
@@ -11383,6 +11389,10 @@ window.FAMILY_DATA = {
     {
      "date": "2026-10-08",
      "note": "About text rewritten as narrative; the earlier research-note text is kept under Evidence notes."
+    },
+    {
+     "date": "2026-11-30",
+     "note": "Confidence changed from confirmed to probable: the badge rates the link to John, which depends on Keturah Tuttle being the daughter of John Tuthill and Temperance Smith."
     }
    ],
    "media": [
@@ -50456,8 +50466,8 @@ window.FAMILY_DATA = {
    },
    "source": "research",
    "link": {
-    "confidence": "confirmed",
-    "note": "Lavenham register and will abstract printed in Hammond (1902)."
+    "confidence": "probable",
+    "note": "Lavenham register and will abstract printed in Hammond (1902). Their own place in the family is documented, but the link to John runs through Bull Smith's line and Keturah Tuttle's parentage (about 80%), so it is probable, not confirmed (capped 30 Nov 2026)."
    },
    "aka": [
     "Thomas Hamond"
@@ -50471,7 +50481,8 @@ window.FAMILY_DATA = {
     "famouskin.com, William Hammond of Watertown famous-kin charts (user-compiled; only the first generation of each was checked against the 1902 Hammond genealogy): https://famouskin.com/famous-kin-menu.php?name=13121+william+hammond",
     "Research report \"Living notable relatives of Johnny Meier\", 11 Nov 2026 (Claude Docs, private to John)",
     "R. C. Anderson, NEHGR 150:433–35: Rose Trippe Hammond's 1633 will proves John Livermore of Watertown a son of Daniel Livermore and Elizabeth Hammond",
-    "Research report \"Living notable relatives of Johnny Meier\", revised 12 Nov 2026 (five celebrity links checked in depth)"
+    "Research report \"Living notable relatives of Johnny Meier\", revised 12 Nov 2026 (five celebrity links checked in depth)",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)"
    ],
    "handoff": {
     "section": "3.4 Colonial Long Island, New England and English lines",
@@ -50502,6 +50513,10 @@ window.FAMILY_DATA = {
     {
      "date": "2026-11-12",
      "note": "Fonda (11C2R ~46%) and Upton (13C ~44%) checked in depth, 12 Nov 2026."
+    },
+    {
+     "date": "2026-11-30",
+     "note": "Confidence changed from confirmed to probable: the badge rates the link to John, which depends on Keturah Tuttle being the daughter of John Tuthill and Temperance Smith."
     }
    ],
    "media": [
@@ -50527,8 +50542,8 @@ window.FAMILY_DATA = {
    },
    "source": "research",
    "link": {
-    "confidence": "confirmed",
-    "note": "Lavenham register (Hammond 1902)."
+    "confidence": "probable",
+    "note": "Lavenham register (Hammond 1902). Their own place in the family is documented, but the link to John runs through Bull Smith's line and Keturah Tuttle's parentage (about 80%), so it is probable, not confirmed (capped 30 Nov 2026)."
    },
    "aka": [
     "Rose Hammond",
@@ -50538,7 +50553,8 @@ window.FAMILY_DATA = {
    "summary": "Widow who remarried within five months of her husband's death and held the family estate into the 1640s; John's 12th-great-grandmother.",
    "bio": "Rose Trippe, John's 12th-great-grandmother, was a sister of William Trippe. Also known as Rose Hammond, she was widowed and remarried within five months of her husband's death, taking Robert Stuard as her second husband on 30 April 1590. She held the estate until 1647 or later, and died after that year.",
    "sources": [
-    "Hammond (1902)"
+    "Hammond (1902)",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)"
    ],
    "handoff": {
     "section": "3.4 Colonial Long Island, New England and English lines",
@@ -50565,6 +50581,10 @@ window.FAMILY_DATA = {
     {
      "date": "2026-10-08",
      "note": "About text rewritten as narrative; the earlier research-note text is kept under Evidence notes."
+    },
+    {
+     "date": "2026-11-30",
+     "note": "Confidence changed from confirmed to probable: the badge rates the link to John, which depends on Keturah Tuttle being the daughter of John Tuthill and Temperance Smith."
     }
    ],
    "researchNotes": "Sister of William Trippe. Remarried Robert Stuard 30 Apr 1590 and held the estate until 1647 or later."
@@ -50892,8 +50912,8 @@ window.FAMILY_DATA = {
    },
    "source": "research",
    "link": {
-    "confidence": "confirmed",
-    "note": "Baptism (Norfolk RO PD 281/1) and will (Akerly pp. 3–4) confirmed."
+    "confidence": "probable",
+    "note": "Baptism (Norfolk RO PD 281/1) and will (Akerly pp. 3–4) confirmed. Their own place in the family is documented, but the link to John runs through Bull Smith's line and Keturah Tuttle's parentage (about 80%), so it is probable, not confirmed (capped 30 Nov 2026)."
    },
    "aka": [
     "Henry Tuthill of Tharston"
@@ -50904,7 +50924,8 @@ window.FAMILY_DATA = {
    "sources": [
     "Norfolk RO PD 281/1",
     "Akerly (1898) pp. 3–4",
-    "WikiTree Tuthill-60, https://www.wikitree.com/wiki/Tuthill-60"
+    "WikiTree Tuthill-60, https://www.wikitree.com/wiki/Tuthill-60",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)"
    ],
    "handoff": {
     "section": "3.4 Colonial Long Island, New England and English lines",
@@ -50931,6 +50952,10 @@ window.FAMILY_DATA = {
     {
      "date": "2026-10-08",
      "note": "About text rewritten as narrative; the earlier research-note text is kept under Evidence notes."
+    },
+    {
+     "date": "2026-11-30",
+     "note": "Confidence changed from confirmed to probable: the badge rates the link to John, which depends on Keturah Tuttle being the daughter of John Tuthill and Temperance Smith."
     }
    ],
    "media": [
@@ -52007,14 +52032,15 @@ window.FAMILY_DATA = {
    },
    "source": "research",
    "link": {
-    "confidence": "confirmed",
-    "note": "His will names 'my father, James Tuthill'."
+    "confidence": "probable",
+    "note": "His will names 'my father, James Tuthill'. Their own place in the family is documented, but the link to John runs through Bull Smith's line and Keturah Tuttle's parentage (about 80%), so it is probable, not confirmed (capped 30 Nov 2026)."
    },
    "tags": [],
    "summary": "Brother of Capt. John Tuttle and John's 7th-great-grand-uncle; he died young at New Windsor, New York, about 1756, leaving five children.",
    "bio": "James Tuthill was a brother of Capt. John Tuttle, which makes him John's 7th-great-grand-uncle. He made his will at New Windsor in Ulster (now Orange) County, New York, on 17 March 1756, naming as executors 'my father, James Tuthill, and Selah Strong, both of Orange County', a clause that shows the elder James Tuthill had by then settled in Orange County. He died young, between 1756 and 1757, leaving five children.",
    "sources": [
-    "Abstracts of Wills, NYHS vol. V, Liber 20 p. 25, https://archive.org/details/abstractswillso04kellgoog"
+    "Abstracts of Wills, NYHS vol. V, Liber 20 p. 25, https://archive.org/details/abstractswillso04kellgoog",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)"
    ],
    "handoff": {
     "section": "3.4 Colonial Long Island, New England and English lines",
@@ -52041,6 +52067,10 @@ window.FAMILY_DATA = {
     {
      "date": "2026-10-08",
      "note": "About text rewritten as narrative; the earlier research-note text is kept under Evidence notes."
+    },
+    {
+     "date": "2026-11-30",
+     "note": "Confidence changed from confirmed to probable: the badge rates the link to John, which depends on Keturah Tuttle being the daughter of John Tuthill and Temperance Smith."
     }
    ],
    "media": [
@@ -52271,14 +52301,17 @@ window.FAMILY_DATA = {
    },
    "source": "research",
    "link": {
-    "confidence": "confirmed",
-    "note": "Pelletreau (1898); Wood (1920)."
+    "confidence": "probable",
+    "note": "Pelletreau (1898); Wood (1920). Their own place in the family is documented, but the link to John runs through Bull Smith's line and Keturah Tuttle's parentage (about 80%), so it is probable, not confirmed (capped 30 Nov 2026)."
    },
    "tags": [],
-   "summary": "Brother of Job Smith — John's 9th-great-grand-uncle; founder of the Hauppauge Smith branch.",
+   "summary": "Son of Bull Smith whose land at the head of the Nissequogue River became the Hauppauge Smith estate; John's 9th-great-grand-uncle.",
    "sources": [
     "Pelletreau (1898) pp. 58–59, 236, 248",
-    "Wood, History of Hauppauge (1920) p. 25, https://archive.org/details/historyofhauppau00wood_0"
+    "Wood, History of Hauppauge (1920) p. 25, https://archive.org/details/historyofhauppau00wood_0",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)",
+    "W. S. Pelletreau, Records of the Town of Smithtown (1898): https://archive.org/details/recordsoftownofs00smitrich",
+    "Simeon Wood, A History of Hauppauge, Long Island (1920), pp. 9–28, 46: https://archive.org/details/historyofhauppau00wood_0"
    ],
    "handoff": {
     "section": "3.4 Colonial Long Island, New England and English lines",
@@ -52301,8 +52334,18 @@ window.FAMILY_DATA = {
     {
      "date": "2026-10-08",
      "note": "Round 4 (round4 imported) from research/imported/round4/people/H0270.json."
+    },
+    {
+     "date": "2026-11-30",
+     "note": "Confidence changed from confirmed to probable: the badge rates the link to John, which depends on Keturah Tuttle being the daughter of John Tuthill and Temperance Smith."
+    },
+    {
+     "date": "2026-11-30",
+     "note": "Bio written from the Hauppauge founders report (Wood 1920, Pelletreau 1898)."
     }
-   ]
+   ],
+   "bio": "Daniel Smith was one of the sons of Richard \"Bull\" Smith, the patentee of Smithtown, and his wife Sarah Hammond, and a brother of John's 9th-great-grandfather Job Smith. In 1688, when their parents settled land on Job at the Northeast Branch, Job's fifty acres were described as adjoining \"the land in the occupation of Daniel Smith\", so the two brothers farmed side by side at the edge of what became Hauppauge.\n\nDaniel's share of his father's patent lay at the head of the Nissequogue River, at the springs the Indians called Happogs, where the Smithtown patent met the Islip and Winnecomack grants. He died before 1715, and when the Smithtown lands were divided among Bull Smith's grandchildren in 1736 his son Daniel 2d and daughter Deborah drew the Hauppauge land on his right. Daniel 2d bought out his sister and left the estate to his sons Caleb and Joshua, whose houses, the only two the Smiths ever built there, began the Smith side of the hamlet.",
+   "researchNotes": "Pelletreau (1898) pp. 56–59 (1688 deed to Job, bounded by 'the land in the occupation of Daniel Smith'), 236, 248; Pelletreau pp. 311ff (10 Apr 1736: land laid out to Daniel Smith 2d 'on the right of his late father Daniel Smith', incl. 493 acres at the head of the river adjoining the Islip line). Wood (1920) p. 25: the Hauppauge land fell to Daniel 2d and his sister Deborah; he bought her out. Death 'BEF 1715' from the compiled sources."
   },
   {
    "id": "H0271",
@@ -52318,16 +52361,18 @@ window.FAMILY_DATA = {
    },
    "source": "research",
    "link": {
-    "confidence": "confirmed",
-    "note": "Pelletreau land lay-outs and will."
+    "confidence": "probable",
+    "note": "Pelletreau land lay-outs and will. Their own place in the family is documented, but the link to John runs through Bull Smith's line and Keturah Tuttle's parentage (about 80%), so it is probable, not confirmed (capped 30 Nov 2026)."
    },
    "tags": [],
    "summary": "Master of the Hauppauge estate at Smithtown and first cousin of John's 8th-great-grandfather James Smith; John's 1st cousin 10 times removed.",
-   "bio": "Daniel Smith, born in 1691, was John's 1st cousin 10 times removed and a first cousin of John's 8th-great-grandfather James Smith, whose land bordered his. When Smithtown was divided among Bull Smith's heirs, the Hauppauge land fell to Daniel and his sister Deborah; he bought out her share and left the estate to his sons Caleb and Joshua. On 10 April 1736 he received land on the right of his late father Daniel Smith, including 493 acres at the head of the river adjoining the Islip line, and his unexecuted will gave his fourth son Joshua the Hauppauge Neck, 893 acres bounded south by the Islip line, west by the river and north by the north-east branch.\n\nHe married Hannah Brewster (1698-1761), which is why the family name Joshua Brewster Smith arose; whether she belonged to the same Brewster family as John Thompson's supposed wife is unproven. Their children were Daniel (1720-1795), Obadiah (1722-1794), Caleb (1724-1800), Ruth (born 1726, who married Job Smith 2d), Deborah (born 1729, second wife of Epenetus Smith 1st), Joshua (born 1732), Mary (born 1735, who married Judge William Smith and was the mother of Senator and General John Smith) and Micah (born 1739). Through his son Obadiah he was the grandfather of Mary Smith, wife of the Culper spy Abraham Woodhull.\n\nHis second wife was Tabitha Floyd, sister of William Floyd, the signer of the Declaration of Independence; after Daniel's death on 13 January 1763 she married Daniel Reeve and died on 27 May 1812 aged 78.",
+   "bio": "Daniel Smith, born in 1691, was John's 1st cousin 10 times removed and a first cousin of John's 8th-great-grandfather James Smith, whose land bordered his. When Smithtown was divided among Bull Smith's heirs, the Hauppauge land, at the springs where the Smithtown, Islip and Winnecomack grants met, fell to Daniel and his sister Deborah; he bought out her share and left the estate to his sons Caleb and Joshua. On 10 April 1736 he received land on the right of his late father Daniel Smith, including 493 acres at the head of the river adjoining the Islip line, and his unexecuted will gave his fourth son Joshua the Hauppauge Neck, 893 acres bounded south by the Islip line, west by the river and north by the north-east branch.\n\nHe married Hannah Brewster (1698-1761), which is why the family name Joshua Brewster Smith arose; whether she belonged to the same Brewster family as John Thompson's supposed wife is unproven. Their children were Daniel (1720-1795), Obadiah (1722-1794), Caleb (1724-1800), Ruth (born 1726, who married Job Smith 2d), Deborah (born 1729, second wife of Epenetus Smith 1st), Joshua (born 1732), Mary (born 1735, who married Judge William Smith and was the mother of Senator and General John Smith) and Micah (born 1739). Through his son Obadiah he was the grandfather of Mary Smith, wife of the Culper spy Abraham Woodhull.\n\nHis second wife was Tabitha Floyd, sister of William Floyd, the signer of the Declaration of Independence; after Daniel's death on 13 January 1763 she married Daniel Reeve and died on 27 May 1812 aged 78.",
    "sources": [
     "Pelletreau (1898) pp. 236, 248, 359–363; App. pp. 476–478",
     "Wood (1920) p. 25",
-    "[R4-S1] W. S. Pelletreau (ed.), Records of the Town of Smithtown (1898), Appendix (archive.org full text, scans recordsoftownofs00smitrich and recordstownsmit00pellgoog), App. pp. 476-477 (secondary) https://archive.org/details/recordsoftownofs00smitrich"
+    "[R4-S1] W. S. Pelletreau (ed.), Records of the Town of Smithtown (1898), Appendix (archive.org full text, scans recordsoftownofs00smitrich and recordstownsmit00pellgoog), App. pp. 476-477 (secondary) https://archive.org/details/recordsoftownofs00smitrich",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)",
+    "Simeon Wood, A History of Hauppauge, Long Island (1920), pp. 9–28, 46: https://archive.org/details/historyofhauppau00wood_0"
    ],
    "handoff": {
     "section": "3.4 Colonial Long Island, New England and English lines",
@@ -52350,6 +52395,10 @@ window.FAMILY_DATA = {
     {
      "date": "2026-10-08",
      "note": "About text rewritten as narrative; the earlier research-note text is kept under Evidence notes."
+    },
+    {
+     "date": "2026-11-30",
+     "note": "Confidence changed from confirmed to probable: the badge rates the link to John, which depends on Keturah Tuttle being the daughter of John Tuthill and Temperance Smith."
     }
    ],
    "media": [
@@ -52432,16 +52481,18 @@ window.FAMILY_DATA = {
    },
    "source": "research",
    "link": {
-    "confidence": "confirmed",
-    "note": "Pelletreau; Wood."
+    "confidence": "probable",
+    "note": "Pelletreau; Wood. Their own place in the family is documented, but the link to John runs through Bull Smith's line and Keturah Tuttle's parentage (about 80%), so it is probable, not confirmed (capped 30 Nov 2026)."
    },
    "tags": [],
    "summary": "Co-heir of Hauppauge and a 'sturdy patriot' who refused the oath to the King during the British occupation of Long Island; John's 2nd cousin 9 times removed.",
-   "bio": "Caleb Smith I was born on 25 June 1724, a great-grandson of Bull Smith through Daniel Smith and Daniel 2d, and one of the co-heirs of Hauppauge. He married on 3 March 1755. The farm known as the 'Caleb place' at Hauppauge is credited to him.\n\nDuring the British occupation of Long Island in the Revolution he was remembered as 'a sturdy patriot' who refused to take the oath of allegiance to the King, although many of his kinsmen signed it. He died on 23 October 1800.",
+   "bio": "Caleb Smith I was born on 25 June 1724, a great-grandson of Bull Smith through Daniel Smith and Daniel 2d, and one of the co-heirs of Hauppauge. He married on 3 March 1755. The farm known as the 'Caleb place' at Hauppauge is credited to him, and his house west of the west brook was one of only two the Smiths built in the hamlet. The track to it was remembered as Caleb's Path, and in 1763, after a long dispute over where the Smithtown patent ended, commissioners fixed the head of the Nissequogue River at \"the springs by Caleb Smith's\".\n\nDuring the British occupation of Long Island in the Revolution he was remembered as 'a sturdy patriot' who refused to take the oath of allegiance to the King, although many of his kinsmen signed it. He died on 23 October 1800.",
    "sources": [
     "Wood (1920) pp. 25–26",
     "Pelletreau (1898)",
-    "[R4-S1] W. S. Pelletreau (ed.), Records of the Town of Smithtown (1898), Appendix (archive.org full text, scans recordsoftownofs00smitrich and recordstownsmit00pellgoog), App. pp. 476-477, 491 (secondary) https://archive.org/details/recordsoftownofs00smitrich"
+    "[R4-S1] W. S. Pelletreau (ed.), Records of the Town of Smithtown (1898), Appendix (archive.org full text, scans recordsoftownofs00smitrich and recordstownsmit00pellgoog), App. pp. 476-477, 491 (secondary) https://archive.org/details/recordsoftownofs00smitrich",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)",
+    "Simeon Wood, A History of Hauppauge, Long Island (1920), pp. 9–28, 46: https://archive.org/details/historyofhauppau00wood_0"
    ],
    "handoff": {
     "section": "3.4 Colonial Long Island, New England and English lines",
@@ -52464,6 +52515,14 @@ window.FAMILY_DATA = {
     {
      "date": "2026-10-08",
      "note": "About text rewritten as narrative; the earlier research-note text is kept under Evidence notes."
+    },
+    {
+     "date": "2026-11-30",
+     "note": "Confidence changed from confirmed to probable: the badge rates the link to John, which depends on Keturah Tuttle being the daughter of John Tuthill and Temperance Smith."
+    },
+    {
+     "date": "2026-11-30",
+     "note": "Added Caleb's Path and the 1763 boundary at 'the springs by Caleb Smith's' (Wood pp. 14–15, 25–26)."
     }
    ],
    "events": [
@@ -52489,17 +52548,19 @@ window.FAMILY_DATA = {
    },
    "source": "research",
    "link": {
-    "confidence": "confirmed",
-    "note": "Pelletreau App. p. 478; Wood."
+    "confidence": "probable",
+    "note": "Pelletreau App. p. 478; Wood. Their own place in the family is documented, but the link to John runs through Bull Smith's line and Keturah Tuttle's parentage (about 80%), so it is probable, not confirmed (capped 30 Nov 2026)."
    },
    "tags": [],
    "summary": "Builder of the Joshua Smith House at Hauppauge, home to four generations of his family; John's 2nd cousin 9 times removed.",
-   "bio": "Joshua Smith (1732–1814) built the Joshua Smith House at Hauppauge. Accounts of its date differ: one puts it about 1769, not far west of Thomas Wheeler's at the old store and post-office corner, while a family scrapbook dates the salt-box house to about 1761 or possibly earlier, the year of Joshua's marriage in October 1761. Four generations of the family lived there: Joshua himself, Judge Joshua Smith II, Senator Joshua B. Smith and Ellen. The house was remodeled in 1819 and demolished in 1960; the woodwork of its hall is now preserved at the Henry Francis duPont Winterthur Museum. He is John's 2nd cousin 9 times removed.",
+   "bio": "Joshua Smith (1732–1814) built the Joshua Smith House at Hauppauge. Accounts of its date differ: one puts it about 1769, not far west of Thomas Wheeler's at the old store and post-office corner, while a family scrapbook dates the salt-box house to about 1761 or possibly earlier, the year of Joshua's marriage in October 1761. It was one of only two houses the Smiths built at Hauppauge, and the road to it is still called Joshua's Path. Four generations of the family lived there: Joshua himself, Judge Joshua Smith II, Senator Joshua B. Smith and Ellen. The house was remodeled in 1819 and demolished in 1960; the woodwork of its hall is now preserved at the Henry Francis duPont Winterthur Museum. He is John's 2nd cousin 9 times removed.",
    "sources": [
     "Wood (1920) pp. 25–26",
     "Rockwell scrapbook (1968)",
     "Pelletreau (1898) p. 236 note; App. p. 478",
-    "Drive photo caption (Joshua Smith house)"
+    "Drive photo caption (Joshua Smith house)",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)",
+    "Simeon Wood, A History of Hauppauge, Long Island (1920), pp. 9–28, 46: https://archive.org/details/historyofhauppau00wood_0"
    ],
    "handoff": {
     "section": "3.4 Colonial Long Island, New England and English lines",
@@ -52526,6 +52587,14 @@ window.FAMILY_DATA = {
     {
      "date": "2026-10-08",
      "note": "About text rewritten as narrative; the earlier research-note text is kept under Evidence notes."
+    },
+    {
+     "date": "2026-11-30",
+     "note": "Confidence changed from confirmed to probable: the badge rates the link to John, which depends on Keturah Tuttle being the daughter of John Tuthill and Temperance Smith."
+    },
+    {
+     "date": "2026-11-30",
+     "note": "Added Joshua's Path and the two-Smith-houses detail (Wood pp. 15, 25–26)."
     }
    ],
    "researchNotes": "Wood: house built 'about 1769, not far west of Thomas Wheeler's' (the old store/post office corner); the 1968 Rockwell scrapbook dates it 'circa 1761 or possibly earlier', a salt-box; he married in October 1761 (Pelletreau App. p. 478). A photo caption in John's Drive: 'built c. 1761, remodeled in 1819, demolished in 1960. Hall woodwork now at the Henry Francis duPont Winterthur Museum'. Four generations lived there: Joshua I, Judge Joshua II, Sen. Joshua B., Ellen. No Find a Grave memorial found for him."
@@ -52591,8 +52660,8 @@ window.FAMILY_DATA = {
    },
    "source": "research",
    "link": {
-    "confidence": "confirmed",
-    "note": "Will abstract (Pelletreau p. 46). Ruled out as Temperance Tuttle's father."
+    "confidence": "probable",
+    "note": "Will abstract (Pelletreau p. 46). Ruled out as Temperance Tuttle's father. Their own place in the family is documented, but the link to John runs through Bull Smith's line and Keturah Tuttle's parentage (about 80%), so it is probable, not confirmed (capped 30 Nov 2026)."
    },
    "aka": [
     "Ebenezer Smith 1st"
@@ -52602,7 +52671,8 @@ window.FAMILY_DATA = {
    "bio": "Ebenezer Smith was born on 20 February 1712, the son of Richard Smith 2d and a grandson of Bull Smith. The family record of his father's children gives the event in the words of the time: 'Ebenezer Smith Sun of Richard Smith was borne ye twentieth Day of February about 2 o'clock in the afternoone In the yeare of our Lord 1712.'\n\nHe married Anna, a daughter of Job Smith 2d, and their children were Richard 4th, Phineas, who was lost at sea, Temperance, who married Jonas Platt, Hannah, who married Joshua Smith 1st, and Anna, who married Rev. William Dodge. His will, dated 25 July 1747 and proved in January 1748, left £100 to each of his daughters Temperance, Anna and Hannah when they came of age. His widow Anna married Zephaniah Platt. His homestead passed down the male line and was still held by his descendants in 1898 as the 'Dick 'Nezer Place'.\n\nThrough his son Richard 4th he was the great-grandfather of Judge J. Lawrence Smith. He is John's 1st cousin 10 times removed through Bull Smith. He was once thought a possible father of the Temperance Tuttle in John's own line, but that has been ruled out.",
    "sources": [
     "Pelletreau (1898) pp. 46, 465, 472, 475",
-    "[R4-S1] W. S. Pelletreau (ed.), Records of the Town of Smithtown (1898), Appendix (archive.org full text, scans recordsoftownofs00smitrich and recordstownsmit00pellgoog), App. pp. 465-466 (secondary) https://archive.org/details/recordsoftownofs00smitrich"
+    "[R4-S1] W. S. Pelletreau (ed.), Records of the Town of Smithtown (1898), Appendix (archive.org full text, scans recordsoftownofs00smitrich and recordstownsmit00pellgoog), App. pp. 465-466 (secondary) https://archive.org/details/recordsoftownofs00smitrich",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)"
    ],
    "handoff": {
     "section": "3.4 Colonial Long Island, New England and English lines",
@@ -52625,6 +52695,10 @@ window.FAMILY_DATA = {
     {
      "date": "2026-10-08",
      "note": "About text rewritten as narrative; the earlier research-note text is kept under Evidence notes."
+    },
+    {
+     "date": "2026-11-30",
+     "note": "Confidence changed from confirmed to probable: the badge rates the link to John, which depends on Keturah Tuttle being the daughter of John Tuthill and Temperance Smith."
     }
    ],
    "birth": {
@@ -52639,8 +52713,8 @@ window.FAMILY_DATA = {
    "sex": "F",
    "source": "research",
    "link": {
-    "confidence": "confirmed",
-    "note": "Pelletreau App. pp. 472, 475."
+    "confidence": "probable",
+    "note": "Pelletreau App. pp. 472, 475. Their own place in the family is documented, but the link to John runs through Bull Smith's line and Keturah Tuttle's parentage (about 80%), so it is probable, not confirmed (capped 30 Nov 2026)."
    },
    "aka": [
     "Anna Platt"
@@ -52649,7 +52723,8 @@ window.FAMILY_DATA = {
    "summary": "Granddaughter of Job Smith, widow of Ebenezer Smith and wife of Zephaniah Platt; John's 1st cousin 9 times removed.",
    "sources": [
     "Pelletreau (1898) App. pp. 472, 475",
-    "[R4-S1] W. S. Pelletreau (ed.), Records of the Town of Smithtown (1898), Google scan (archive.org full text; used where the other scan's OCR drops text), App. pp. 465-466 (secondary) https://archive.org/details/recordstownsmit00pellgoog"
+    "[R4-S1] W. S. Pelletreau (ed.), Records of the Town of Smithtown (1898), Google scan (archive.org full text; used where the other scan's OCR drops text), App. pp. 465-466 (secondary) https://archive.org/details/recordstownsmit00pellgoog",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)"
    ],
    "handoff": {
     "section": "3.4 Colonial Long Island, New England and English lines",
@@ -52672,6 +52747,10 @@ window.FAMILY_DATA = {
     {
      "date": "2026-10-08",
      "note": "About text rewritten as narrative; the earlier research-note text is kept under Evidence notes."
+    },
+    {
+     "date": "2026-11-30",
+     "note": "Confidence changed from confirmed to probable: the badge rates the link to John, which depends on Keturah Tuttle being the daughter of John Tuthill and Temperance Smith."
     }
    ],
    "death": {
@@ -52698,8 +52777,8 @@ window.FAMILY_DATA = {
    },
    "source": "research",
    "link": {
-    "confidence": "confirmed",
-    "note": "Pelletreau App. pp. 465 and 475 state her marriage twice."
+    "confidence": "probable",
+    "note": "Pelletreau App. pp. 465 and 475 state her marriage twice. Their own place in the family is documented, but the link to John runs through Bull Smith's line and Keturah Tuttle's parentage (about 80%), so it is probable, not confirmed (capped 30 Nov 2026)."
    },
    "aka": [
     "Temperance Platt"
@@ -52709,7 +52788,8 @@ window.FAMILY_DATA = {
    "bio": "Temperance Smith descended from Job Smith through Job Smith 2d and his daughter Anna, which makes her John's 2nd cousin 8 times removed. She married Jonas Platt, who was also her stepbrother: her widowed mother Anna had married Jonas's father, Zephaniah Platt. Jonas died in 1775 aged 44, and Temperance lived on as his widow until her own death on 12 March 1813. Their children included Col. Richard Platt. She is a different woman from John's ancestor Temperance Tuttle, who shared her first name.",
    "sources": [
     "Pelletreau (1898) App. pp. 465, 475",
-    "Uploaded Hauppauge report"
+    "Uploaded Hauppauge report",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)"
    ],
    "handoff": {
     "section": "3.4 Colonial Long Island, New England and English lines",
@@ -52736,6 +52816,10 @@ window.FAMILY_DATA = {
     {
      "date": "2026-10-08",
      "note": "About text rewritten as narrative; the earlier research-note text is kept under Evidence notes."
+    },
+    {
+     "date": "2026-11-30",
+     "note": "Confidence changed from confirmed to probable: the badge rates the link to John, which depends on Keturah Tuttle being the daughter of John Tuthill and Temperance Smith."
     }
    ],
    "researchNotes": "Married Jonas Platt, her stepbrother (her widowed mother Anna married Jonas's father Zephaniah Platt). Jonas died in 1775 aged 44; she died 12 Mar 1813 his widow. Children included Col. Richard Platt."
@@ -52770,7 +52854,9 @@ window.FAMILY_DATA = {
     "Wikipedia, https://en.wikipedia.org/wiki/Joshua_Smith_(New_York_politician)",
     "Suffolk County Parks, https://suffolkcountyny.gov/Departments/Parks/Our-Parks/Blydenburgh-County-Park",
     "[R4-S1] W. S. Pelletreau (ed.), Records of the Town of Smithtown (1898), Appendix (archive.org full text, scans recordsoftownofs00smitrich and recordstownsmit00pellgoog), App. p. 477 (secondary) https://archive.org/details/recordsoftownofs00smitrich",
-    "[R4-S2] Wikipedia, 'Joshua Smith (New York politician)' (intro via MediaWiki API) (secondary) https://en.wikipedia.org/wiki/Joshua_Smith_(New_York_politician)"
+    "[R4-S2] Wikipedia, 'Joshua Smith (New York politician)' (intro via MediaWiki API) (secondary) https://en.wikipedia.org/wiki/Joshua_Smith_(New_York_politician)",
+    "Simeon Wood, A History of Hauppauge, Long Island (1920), pp. 9–28, 46: https://archive.org/details/historyofhauppau00wood_0",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)"
    ],
    "handoff": {
     "section": "3.4 Colonial Long Island, New England and English lines",
@@ -52829,12 +52915,12 @@ window.FAMILY_DATA = {
    },
    "source": "research",
    "link": {
-    "confidence": "confirmed",
-    "note": "Wood; Patch; Rockwell."
+    "confidence": "probable",
+    "note": "Wood; Patch; Rockwell. Their own place in the family is documented, but the link to John runs through Bull Smith's line and Keturah Tuttle's parentage (about 80%), so it is probable, not confirmed (capped 30 Nov 2026)."
    },
    "tags": [],
    "summary": "Smithtown descendant of Bull Smith who built a house at Hauppauge in 1790 and later moved to Commack; John's 3rd cousin 8 times removed.",
-   "bio": "Caleb Smith, the second of that name in his line, was born on 22 September 1762, a descendant of Bull Smith through Daniel Smith, Daniel 2d and the elder Caleb, which makes him John's 3rd cousin 8 times removed. In 1790 he built a house in Hauppauge, reported to have stood at Veterans Highway and Old Willets Path, where the Suffolk County Police Fourth Precinct is today. He married Elizabeth, daughter of Aaron Smith 2d, in 1795, and in 1798 he was a partner in a mill. Elizabeth was presumably a granddaughter of the Aaron Smith who was a son of Job Smith, which would make the children John's cousins through that line as well.\n\nIn 1819 Caleb moved to Commack, giving the Hauppauge house to his daughter Sarah when she married Maj. Ebenezer Smith. He died on 5 December 1831.",
+   "bio": "Caleb Smith, the second of that name in his line, was born on 22 September 1762, a descendant of Bull Smith through Daniel Smith, Daniel 2d and the elder Caleb, which makes him John's 3rd cousin 8 times removed. In 1790 he built a house in Hauppauge, reported to have stood at Veterans Highway and Old Willets Path, where the Suffolk County Police Fourth Precinct is today. He married Elizabeth, daughter of Aaron Smith 2d, in 1795, and in 1798 he joined Joshua Smith II and Isaac Blydenburgh in damming the headwaters of the Nissequogue to build the New Mills, whose pond is now in Blydenburgh County Park. Elizabeth was presumably a granddaughter of the Aaron Smith who was a son of Job Smith, which would make the children John's cousins through that line as well.\n\nIn 1819 Caleb moved to Commack, giving the Hauppauge house to his daughter Sarah when she married Maj. Ebenezer Smith. He died on 5 December 1831.",
    "residences": [
     {
      "date": "1790",
@@ -52849,7 +52935,9 @@ window.FAMILY_DATA = {
     "Patch, https://patch.com/new-york/commack/commack-history-caleb-smith-ii",
     "Rockwell scrapbook",
     "Wood (1920) p. 26",
-    "[R4-S1] W. S. Pelletreau (ed.), Records of the Town of Smithtown (1898), Appendix (archive.org full text, scans recordsoftownofs00smitrich and recordstownsmit00pellgoog), App. p. 477 (secondary) https://archive.org/details/recordsoftownofs00smitrich"
+    "[R4-S1] W. S. Pelletreau (ed.), Records of the Town of Smithtown (1898), Appendix (archive.org full text, scans recordsoftownofs00smitrich and recordstownsmit00pellgoog), App. p. 477 (secondary) https://archive.org/details/recordsoftownofs00smitrich",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)",
+    "Simeon Wood, A History of Hauppauge, Long Island (1920), pp. 9–28, 46: https://archive.org/details/historyofhauppau00wood_0"
    ],
    "handoff": {
     "section": "3.4 Colonial Long Island, New England and English lines",
@@ -52872,6 +52960,10 @@ window.FAMILY_DATA = {
     {
      "date": "2026-10-08",
      "note": "About text rewritten as narrative; the earlier research-note text is kept under Evidence notes."
+    },
+    {
+     "date": "2026-11-30",
+     "note": "Confidence changed from confirmed to probable: the badge rates the link to John, which depends on Keturah Tuttle being the daughter of John Tuthill and Temperance Smith."
     }
    ],
    "events": [
@@ -52910,7 +53002,9 @@ window.FAMILY_DATA = {
     "Find a Grave 38871768, https://www.findagrave.com/memorial/38871768",
     "Wood (1920)",
     "LOC HABS NY-5414, https://www.loc.gov/pictures/item/ny0780/",
-    "Pelletreau App."
+    "Pelletreau App.",
+    "Simeon Wood, A History of Hauppauge, Long Island (1920), pp. 9–28, 46: https://archive.org/details/historyofhauppau00wood_0",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)"
    ],
    "handoff": {
     "section": "3.4 Colonial Long Island, New England and English lines",
@@ -53027,16 +53121,18 @@ window.FAMILY_DATA = {
    "source": "research",
    "link": {
     "confidence": "unverified",
-    "note": "3rd cousin 8x removed only if his father was a son of Deborah Smith (Jonathan's daughter) rather than of Catherine DeHart; the sources do not say. Round 4 (possible → unverified): The proposed blood link is contradicted by Pelletreau's sketch; keep only as a Hauppauge neighbour/in-law."
+    "note": "Not a blood relative: Wood (1920) p. 28 and Pelletreau's sketch make the Hauppauge Blydenburghs descendants of Joseph Blydenburgh 1st's second wife 'Collosia', not of Deborah Smith. Kept as a Hauppauge founding-family neighbour."
    },
    "tags": [],
    "summary": "Patriot of the Revolution buried at Hauppauge (1732–1833), of the Blydenburgh family of Smithtown; not John's blood cousin through Bull Smith.",
-   "bio": "Joseph Blydenburgh was born in 1732 into the Blydenburgh family of Smithtown. The elder Joseph Blydenburgh, son of a Dutch New Yorker, had married Deborah, daughter of Jonathan Smith, on 8 July 1692 (she died before May 1699) and then Catherine DeHart, called 'Collosia' in one account, and had founded the Blydenburgh homestead at the Branch. Pelletreau's sketch of the family shows that this younger Joseph was a son of Joseph Blydenburgh 2d and his wife, a Saxton, and that Joseph 2d was a child of the second marriage, not of Deborah Smith. Joseph therefore does not descend from Bull Smith and is not John's blood cousin by that route. His brother Daniel was killed in the French War.\n\nJoseph moved to Hauppauge, where he survived a British search of his house for gold hidden in a churn. He married Nancy Smith, whose parentage is not recorded; if she was a Bull Smith, their children would be John's cousins. He is recognized as a patriot by the Sons of the American Revolution. He died in 1833 and was buried in Hauppauge Rural Cemetery.",
+   "bio": "Joseph Blydenburgh was born in 1732 into the Blydenburgh family of Smithtown. The elder Joseph Blydenburgh, son of a Dutch New Yorker, had married Deborah, daughter of Jonathan Smith, on 8 July 1692 (she died before May 1699) and then Catherine DeHart, called 'Collosia' in one account, and had founded the Blydenburgh homestead at the Branch. Pelletreau's sketch of the family shows that this younger Joseph was a son of Joseph Blydenburgh 2d and his wife, a Saxton, and that Joseph 2d was a child of the second marriage, not of Deborah Smith. Joseph therefore does not descend from Bull Smith and is not John's blood cousin by that route. His brother Daniel was killed in the French War.\n\nJoseph, the third of the name, came to the wilderness of Hauppauge to rebuild his fortune and bought his land there from the Nicolls, the owners of the Islip side; with the Wheelers he was one of the hamlet's first settling families. He survived a British search of his house for gold hidden in a churn. He married Nancy Smith, whose parentage is not recorded; if she was a Bull Smith, their children would be John's cousins. He is recognized as a patriot by the Sons of the American Revolution. He died in 1833 and was buried in Hauppauge Rural Cemetery.",
    "sources": [
     "Wood (1920) pp. 16, 26–27",
     "jrm Needham I3699, https://jrm.phys.ksu.edu/genealogy/needham/d0002/I3699.html",
     "SAR, https://sarpatriots.sar.org/cemetery/display/375105",
-    "[R4-S1] W. S. Pelletreau (ed.), Records of the Town of Smithtown (1898), Appendix (archive.org full text, scans recordsoftownofs00smitrich and recordstownsmit00pellgoog), App. pp. 483-485 (secondary) https://archive.org/details/recordsoftownofs00smitrich"
+    "[R4-S1] W. S. Pelletreau (ed.), Records of the Town of Smithtown (1898), Appendix (archive.org full text, scans recordsoftownofs00smitrich and recordstownsmit00pellgoog), App. pp. 483-485 (secondary) https://archive.org/details/recordsoftownofs00smitrich",
+    "Simeon Wood, A History of Hauppauge, Long Island (1920), pp. 9–28, 46: https://archive.org/details/historyofhauppau00wood_0",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)"
    ],
    "handoff": {
     "section": "3.4 Colonial Long Island, New England and English lines",
@@ -53067,6 +53163,10 @@ window.FAMILY_DATA = {
     {
      "date": "2026-10-08",
      "note": "About text rewritten as narrative; the earlier research-note text is kept under Evidence notes."
+    },
+    {
+     "date": "2026-11-30",
+     "note": "Relationship resolved: not a blood relative (Wood p. 28). Added his purchase from Nicoll and the founding-family role."
     }
    ],
    "media": [
@@ -53098,9 +53198,9 @@ window.FAMILY_DATA = {
    "conflicts": [
     {
      "field": "relationship",
-     "site": "Possibly 3C8R (Bull -> Jonathan -> Deborah -> Joseph -> Joseph)",
-     "found": "Descends from Joseph 1st's second wife 'Collosia', not Deborah Smith",
-     "assessment": "Not kin via Bull Smith; recommend changing to in-law family / not related."
+     "site": "Formerly 'possibly 3rd cousin 8 times removed' through Deborah Smith",
+     "found": "Wood (1920) p. 28 and Pelletreau: Joseph 3d descends from Joseph 1st's second wife 'Collosia'",
+     "assessment": "Resolved 30 Nov 2026: no blood relationship to John."
     }
    ],
    "researchNotes": "Elder Joseph Blydenburgh, son of a Dutch New Yorker, married Deborah daughter of Jonathan Smith on 8 Jul 1692 (she d. before May 1699), then Catherine DeHart; founded the Blydenburgh homestead at the Branch. This younger Joseph moved to Hauppauge and survived a British search of his house for gold hidden in a churn. SAR-recognized patriot buried in Hauppauge Rural Cemetery.\n\nPelletreau's Blydenburgh family sketch ([R4-S1]) settles the open point: Joseph (1732-1833) was a son of Joseph Blydenburgh 2d and his wife (a Saxton), and Joseph 2d was a child of the immigrant's son Joseph 1st by his second wife 'Collosia' (the Catherine DeHart of other sources), not by Deborah Smith. So Joseph (1732) does not descend from Bull Smith and is not John's blood cousin through that route. His brother Daniel was killed in the French War. He married Nancy Smith, whose parentage is not stated (if she was a Bull Smith, their children would be cousins)."
@@ -53855,15 +53955,16 @@ window.FAMILY_DATA = {
    "suffix": "2d",
    "source": "research",
    "link": {
-    "confidence": "confirmed",
-    "note": "Pelletreau; Gardiner 1890."
+    "confidence": "probable",
+    "note": "Pelletreau; Gardiner 1890. Their own place in the family is documented, but the link to John runs through Bull Smith's line and Keturah Tuttle's parentage (about 80%), so it is probable, not confirmed (capped 30 Nov 2026)."
    },
    "tags": [],
    "summary": "Son of Bull Smith of Smithtown and John's 9th-great-grand-uncle; ancestor of the Woodhull, Gardiner, Tyler, Bailey and J. Lawrence Smith cousins.",
    "bio": "Richard Smith was a son of Bull Smith, the founder of Smithtown, and his wife Sarah Hammond, and is John's 9th-great-grand-uncle. His eldest son inherited the blunderbuss known in the family as \"Old Crib\" that had belonged to Richard's mother, Sarah Hammond.\n\nThrough his daughter Sarah he was a grandfather of General Nathaniel Woodhull, and through his son Nathaniel a grandfather of Mary Smith Gardiner. His descendants include the Woodhull, Gardiner and Tyler, Bailey and J. Lawrence Smith cousins of John's family.",
    "sources": [
     "Pelletreau (1898)",
-    "Gardiner (1890)"
+    "Gardiner (1890)",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)"
    ],
    "handoff": {
     "section": "3.4 Colonial Long Island, New England and English lines",
@@ -53890,6 +53991,10 @@ window.FAMILY_DATA = {
     {
      "date": "2026-10-08",
      "note": "About text rewritten as narrative; the earlier research-note text is kept under Evidence notes."
+    },
+    {
+     "date": "2026-11-30",
+     "note": "Confidence changed from confirmed to probable: the badge rates the link to John, which depends on Keturah Tuttle being the daughter of John Tuthill and Temperance Smith."
     }
    ],
    "researchNotes": "His eldest son inherited his mother Sarah Hammond's blunderbuss 'Old Crib'. Grandchildren include Gen. Nathaniel Woodhull (via Sarah) and Mary Smith Gardiner (via Nathaniel)."
@@ -54955,8 +55060,8 @@ window.FAMILY_DATA = {
    "sex": "F",
    "source": "research",
    "link": {
-    "confidence": "confirmed",
-    "note": "Pelletreau App. pp. 480–481; Lawrence (1858)."
+    "confidence": "probable",
+    "note": "Pelletreau App. pp. 480–481; Lawrence (1858). Their own place in the family is documented, but the link to John runs through Bull Smith's line and Keturah Tuttle's parentage (about 80%), so it is probable, not confirmed (capped 30 Nov 2026)."
    },
    "aka": [
     "Lady Carteret",
@@ -54969,7 +55074,8 @@ window.FAMILY_DATA = {
    "sources": [
     "Pelletreau (1898) App. pp. 480–481",
     "jrm Needham I2515",
-    "Lawrence, Historical Genealogy of the Lawrence Family (1858), https://archive.org/details/historicalgeneal00lawr"
+    "Lawrence, Historical Genealogy of the Lawrence Family (1858), https://archive.org/details/historicalgeneal00lawr",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)"
    ],
    "handoff": {
     "section": "3.4 Colonial Long Island, New England and English lines",
@@ -54996,6 +55102,10 @@ window.FAMILY_DATA = {
     {
      "date": "2026-10-08",
      "note": "About text rewritten as narrative; the earlier research-note text is kept under Evidence notes."
+    },
+    {
+     "date": "2026-11-30",
+     "note": "Confidence changed from confirmed to probable: the badge rates the link to John, which depends on Keturah Tuttle being the daughter of John Tuthill and Temperance Smith."
     }
    ],
    "researchNotes": "Her first husband William Lawrence came on the Planter in 1635 with his stepfather John Tuttell; his estate was £2,021, his sword, plate and personal effects appraised separately at a high figure. Her prenuptial agreement with Gov. Carteret (1681) kept Tew's Neck for her Lawrence sons; she had no Carteret children. Col. Townley came over with Virginia Gov. Lord Howard of Effingham in 1683. Carteret and Townley are in-laws only. Ancestress of the Flushing Lawrence cousins."
@@ -65379,8 +65489,8 @@ window.FAMILY_DATA = {
    "suffix": "2d",
    "source": "research",
    "link": {
-    "confidence": "confirmed",
-    "note": "Named as a son of Job Smith in his grandfather Bull Smith's deed of 30 Aug 1688 (Pelletreau pp. 56–58, 70); Pelletreau App. p. 478 gives his birth, 9 Mar 1679, and his daughters Anna (Mrs Ebenezer Smith) and Charity."
+    "confidence": "probable",
+    "note": "Named as a son of Job Smith in his grandfather Bull Smith's deed of 30 Aug 1688 (Pelletreau pp. 56–58, 70); Pelletreau App. p. 478 gives his birth, 9 Mar 1679, and his daughters Anna (Mrs Ebenezer Smith) and Charity. Their own place in the family is documented, but the link to John runs through Bull Smith's line and Keturah Tuttle's parentage (about 80%), so it is probable, not confirmed (capped 30 Nov 2026)."
    },
    "tags": [],
    "researchLog": [
@@ -65403,12 +65513,17 @@ window.FAMILY_DATA = {
     {
      "date": "2026-11-15",
      "note": "Linked as a child of Job Smith and Elizabeth Thompson so the site can trace the Stanford White heirs' closer descent through Job (8th cousin twice removed)."
+    },
+    {
+     "date": "2026-11-30",
+     "note": "Confidence changed from confirmed to probable: the badge rates the link to John, which depends on Keturah Tuttle being the daughter of John Tuthill and Temperance Smith."
     }
    ],
    "bio": "Job Smith was a son of Job Smith 1st and Elizabeth Thompson, and is John's 9th-great-granduncle. Two of his daughters are important to the web of Smith cousins. Anna married first Ebenezer Smith, son of Richard Smith 2d, and second Zephaniah Platt, and died on 12 March 1813. Charity was the first wife of Edmund Smith 2d. Through Anna and Charity, Judge J. Lawrence Smith, James Clinch Smith, Bessie Smith White and the Bailey and Platt cousins all descend from Job Smith 1st, John's own ancestor.",
    "sources": [
     "[R4-S1] W. S. Pelletreau (ed.), Records of the Town of Smithtown (1898), Appendix (archive.org full text, scans recordsoftownofs00smitrich and recordstownsmit00pellgoog), App. pp. 465-466, 475-476 (secondary) https://archive.org/details/recordsoftownofs00smitrich",
-    "W. S. Pelletreau, Records of the Town of Smithtown (1898), pp. 56–58, 70 and App. pp. 472, 478: https://archive.org/details/recordsoftownofs00smitrich"
+    "W. S. Pelletreau, Records of the Town of Smithtown (1898), pp. 56–58, 70 and App. pp. 472, 478: https://archive.org/details/recordsoftownofs00smitrich",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)"
    ],
    "researchNotes": "Son of Job Smith 1st & Elizabeth Thompson (John's 9th-great-granduncle). Pelletreau ([R4-S1]) names two daughters important to the cousin web: Anna, who married first Ebenezer Smith (son of Richard 2d) and second Zephaniah Platt, and died 12 Mar 1813; and Charity, first wife of Edmund Smith 2d. Through Anna and Charity, Judge J. Lawrence Smith, James Clinch Smith, Bessie Smith White and the Bailey and Platt cousins all descend from Job Smith 1st, John's own ancestor.",
    "summary": "Son of Job Smith and Elizabeth Thompson, whose daughters Anna and Charity tie many Smith, Platt and Bailey cousins to the family; John's 9th-great-granduncle.",
@@ -65956,10 +66071,15 @@ window.FAMILY_DATA = {
    "sources": [
     "[R4-S1] W. S. Pelletreau (ed.), Records of the Town of Smithtown (1898), Google scan (archive.org full text; used where the other scan's OCR drops text), App. p. 466 (secondary) https://archive.org/details/recordstownsmit00pellgoog",
     "[R4-S2] W. S. Pelletreau (ed.), Records of the Town of Smithtown (1898), Appendix (archive.org full text, scans recordsoftownofs00smitrich and recordstownsmit00pellgoog), App. p. 491 (secondary) https://archive.org/details/recordsoftownofs00smitrich",
-    "[R4-S3] Wikipedia, 'J. Lawrence Smith (New York politician)' (intro via MediaWiki API) (secondary) https://en.wikipedia.org/wiki/J._Lawrence_Smith_(New_York_politician)"
+    "[R4-S3] Wikipedia, 'J. Lawrence Smith (New York politician)' (intro via MediaWiki API) (secondary) https://en.wikipedia.org/wiki/J._Lawrence_Smith_(New_York_politician)",
+    "Simeon Wood, A History of Hauppauge, Long Island (1920), pp. 9–28, 46: https://archive.org/details/historyofhauppau00wood_0",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)"
    ],
    "researchNotes": "Daughter of Henry Nicoll and Elizabeth Woodhull, daughter of Gen. Nathaniel Woodhull ([R4-S1], [R4-S2]): Bull Smith -> Richard 2d -> Sarah (m. Nathaniel Woodhull) -> Gen. Nathaniel -> Elizabeth -> Eliza, 5 generations: 4th cousin 7 times removed. After Henry Nicoll's death her mother became the third wife of Gen. John Smith, the U.S. Senator, who thus became Eliza's stepfather ([R4-S2]). She married Richard Smith 5th; their son was Judge J. Lawrence Smith.",
-   "summary": "Granddaughter of Gen. Nathaniel Woodhull and mother of Judge J. Lawrence Smith; John's 4th cousin 7 times removed through Bull Smith."
+   "summary": "Granddaughter of Gen. Nathaniel Woodhull and mother of Judge J. Lawrence Smith; John's 4th cousin 7 times removed through Bull Smith.",
+   "funFacts": [
+    "Her Nicoll forebear William Nicoll (1657–1723) bought the Islip side of Hauppauge from the Secatogue sachem Winnequaheagh in 1683, so the Nicolls were the hamlet's landlords on the south side of Townline Road."
+   ]
   },
   {
    "id": "H0484",
@@ -71729,14 +71849,16 @@ window.FAMILY_DATA = {
    },
    "source": "research",
    "link": {
-    "confidence": "possible",
-    "note": "Added by round-4 research (2026-10-08) from records; relationship: cousin of I282608065309 (probable)."
+    "confidence": "probable",
+    "note": "Probable 4th cousin 7 times removed through Deborah (Smith) Blydenburgh, Bull Smith's granddaughter: the Blydenburgh genealogy and Wood (1920) place the Smithtown Branch line (Richard Blydenburgh 1st, Benjamin) under Joseph 1st and Deborah Smith. Upgraded from possible on 30 Nov 2026 per the Hauppauge founders report; like every Smith cousin it depends on Keturah's parentage."
    },
    "tags": [],
-   "summary": "Miller of Smithtown and a 1798 partner in the Blydenburgh mill; possibly John's 4th cousin 7 times removed through Bull Smith.",
+   "summary": "Miller of Smithtown and a 1798 partner in the Blydenburgh mill; John's 4th cousin 7 times removed through Bull Smith.",
    "bio": "Isaac Blydenburgh (1775–1858) was a miller of Smithtown and in 1798 a partner in the Blydenburgh mill. The Blydenburgh family genealogy traces him from Joseph Blydenburgh 1st and Deborah Smith, a daughter of Jonathan Smith, the eldest son of Bull Smith, through Richard Blydenburgh 1st (1694–1772) and Benjamin Blydenburgh. If that descent holds, he was John's 4th cousin 7 times removed. Joseph 1st's later children by his second wife, Collosia, including Joseph (1732–1833), were not Smith descendants.",
    "sources": [
-    "[R4-S1] W. S. Pelletreau (ed.), Records of the Town of Smithtown (1898), Appendix (archive.org full text, scans recordsoftownofs00smitrich and recordstownsmit00pellgoog), App. pp. 483-486 (secondary) https://archive.org/details/recordsoftownofs00smitrich"
+    "[R4-S1] W. S. Pelletreau (ed.), Records of the Town of Smithtown (1898), Appendix (archive.org full text, scans recordsoftownofs00smitrich and recordstownsmit00pellgoog), App. pp. 483-486 (secondary) https://archive.org/details/recordsoftownofs00smitrich",
+    "Simeon Wood, A History of Hauppauge, Long Island (1920), pp. 9–28, 46: https://archive.org/details/historyofhauppau00wood_0",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)"
    ],
    "manual": true,
    "researchLog": [
@@ -71747,6 +71869,10 @@ window.FAMILY_DATA = {
     {
      "date": "2026-10-08",
      "note": "About text rewritten as narrative; the earlier research-note text is kept under Evidence notes."
+    },
+    {
+     "date": "2026-11-30",
+     "note": "Confidence possible → probable (Hauppauge founders report, Wood 1920)."
     }
    ],
    "researchNotes": "Miller of Smithtown, a 1798 partner in the Blydenburgh mill. Pelletreau's Blydenburgh genealogy traces him from Joseph Blydenburgh 1st and Deborah Smith (daughter of Jonathan, eldest son of Bull Smith) through Richard Blydenburgh 1st (1694-1772) and Benjamin. Path from Bull Smith: Jonathan -> Deborah -> Richard 1st -> Benjamin -> Isaac, 5 generations: 4th cousin 7 times removed. (Joseph 1st's later children by his second wife 'Collosia', including Joseph 1732-1833, are not Smith descendants.)"
@@ -74986,6 +75112,75 @@ window.FAMILY_DATA = {
      "note": "Added from a DAR Genealogical Records Committee lineage sheet (Charity Lamoreaux line) supplied by John."
     }
    ]
+  },
+  {
+   "id": "M0160",
+   "given": "Joshua",
+   "surname": "Horton",
+   "sex": "M",
+   "birth": {
+    "date": "1643"
+   },
+   "death": {
+    "date": "1729",
+    "place": "Southold, Suffolk County, New York, USA"
+   },
+   "source": "research",
+   "manual": true,
+   "link": {
+    "confidence": "probable",
+    "note": "Son of Barnabas Horton of Southold (Horton Genealogy 1876; WikiTree Horton-476). His place as John's 10th-great-grand-uncle depends on the Sarah Horton → Salmon → Browne → Tuthill chain and on Keturah's parentage."
+   },
+   "summary": "Son of Barnabas Horton of Southold, brother of John's 10th-great-grandmother Sarah Horton, and probably the husband of Mary Wheeler, great-aunt of the Wheeler founders of Hauppauge.",
+   "bio": "Joshua Horton was born in 1643, a son of Barnabas Horton, one of the founders of Southold on Long Island, and a brother of Sarah Horton, John's 10th-great-grandmother. He lived at Southold and died in 1729.\n\nAbout 1669 he probably married Mary Wheeler, a daughter of Thomas Wheeler of New Haven and his wife Alice, who had brought her children to Southampton after Thomas's death. Mary's brother John Wheeler became a leading man of East Hampton, and John's grandsons Thomas and Timothy Wheeler were the first settlers of Hauppauge, which was first called \"Wheeler's\" after their houses. The marriage makes the Wheeler founders in-laws of John's Horton ancestors, though not blood relatives.",
+   "researchNotes": "Wood (1920) p. 19 says one of Alice Wheeler's daughters married 'Josiah Horton of Southold'; Barnabas had no son Josiah but did have Joshua (1643–1729), and WikiTree Horton-476 says Joshua 'married Mary Wheeler in about 1669, the daughter of Thomas and Alice Wheeler'. The Horton Genealogy (1876) gives his wife as Mary Tuthill instead. Southold town records or a Horton Bible would settle it.",
+   "conflicts": [
+    {
+     "field": "wife",
+     "site": "Mary Wheeler, m. c.1669 (WikiTree Horton-476; Wood 1920's 'Josiah Horton')",
+     "found": "Mary Tuthill (Horton Genealogy, 1876)",
+     "assessment": "Unresolved; shown as Mary Wheeler, marked possible."
+    }
+   ],
+   "sources": [
+    "Simeon Wood, A History of Hauppauge, Long Island (1920), pp. 9–28, 46: https://archive.org/details/historyofhauppau00wood_0",
+    "WikiTree Horton-476 (Joshua Horton): https://www.wikitree.com/wiki/Horton-476",
+    "G. F. Horton, Horton Genealogy (1876), Project Gutenberg: https://gutenberg.org/cache/epub/53259/pg53259-images.html",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)"
+   ],
+   "researchLog": [
+    {
+     "date": "2026-11-30",
+     "note": "Added from the Hauppauge founders report as the in-law link to the Wheeler founders."
+    }
+   ]
+  },
+  {
+   "id": "M0161",
+   "given": "Mary",
+   "surname": "Wheeler",
+   "sex": "F",
+   "source": "research",
+   "manual": true,
+   "link": {
+    "confidence": "possible",
+    "note": "Wife of Joshua Horton per WikiTree Horton-476 and Wood (1920, as 'Josiah Horton'); the Horton Genealogy (1876) names Joshua's wife Mary Tuthill instead. Related to John by marriage only."
+   },
+   "summary": "Daughter of Thomas and Alice Wheeler and probably the wife of Joshua Horton of Southold; great-aunt of Thomas and Timothy Wheeler, the first settlers of Hauppauge.",
+   "bio": "Mary Wheeler was a daughter of Thomas Wheeler of New Haven, who died about 1640, and his wife Alice, who took the children to Southampton on Long Island and married Josiah Stanborough there; her sister married Francis Sayre of Southampton. About 1669 Mary probably married Joshua Horton of Southold, a son of Barnabas Horton.\n\nHer brother John Wheeler became a militia captain, justice and supervisor of East Hampton. His son Thomas sold the East Hampton house in 1724 and moved to Smithtown, and Thomas's sons Thomas (1710–1783) and Timothy (1713–1784) settled on the Islip side of Hauppauge about 1740. Their houses gave the place its first name, \"Wheeler's\", and Thomas is remembered as Hauppauge's first resident.",
+   "sources": [
+    "Simeon Wood, A History of Hauppauge, Long Island (1920), pp. 9–28, 46: https://archive.org/details/historyofhauppau00wood_0",
+    "WikiTree Horton-476: https://www.wikitree.com/wiki/Horton-476",
+    "WikiTree Wheeler-15565 (John Wheeler): https://www.wikitree.com/wiki/Wheeler-15565",
+    "WeRelate, Josiah Stanborough (1661 will names wife 'Alce'): https://www.werelate.org/wiki/Person:Josiah_Stanborough_%282%29",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)"
+   ],
+   "researchLog": [
+    {
+     "date": "2026-11-30",
+     "note": "Added from the Hauppauge founders report; marriage to Joshua Horton possible (conflicting sources)."
+    }
+   ]
   }
  ],
  "families": [
@@ -77611,7 +77806,8 @@ window.FAMILY_DATA = {
   {
    "id": "HF0122",
    "children": [
-    "H0234"
+    "H0234",
+    "M0160"
    ],
    "husband": "H0237"
   },
@@ -78768,14 +78964,23 @@ window.FAMILY_DATA = {
    "children": []
   },
   {
-   "id": "CF0442",
+   "id": "MF0062",
+   "husband": "M0160",
+   "wife": "M0161",
+   "marriage": {
+    "date": "ABT 1669"
+   },
+   "children": []
+  },
+  {
+   "id": "CF0443",
    "children": [
     "I282608085304"
    ],
    "husband": "H0007"
   },
   {
-   "id": "CF0443",
+   "id": "CF0444",
    "children": [
     "I282608085305"
    ],
@@ -78784,7 +78989,7 @@ window.FAMILY_DATA = {
  ],
  "counts": {
   "gedcom": 341,
-  "research": 670
+  "research": 672
  },
  "stories": [
   {
@@ -80853,7 +81058,25 @@ window.FAMILY_DATA = {
     "H0236"
    ],
    "body": "In the spring of 1640 Sarah Hammond of Watertown was sixteen. Six years earlier she had crossed from Ipswich on the Francis with her mother and her brother John to join her father William, a Lavenham clothier's son who had become one of the town's largest landholders. Her older sisters were already married, and that winter a suitor came to the Hammond house: a Mr. Smith, a man of some standing who lived outside the Bay Colony.\n\nThe two promised to marry, and the promise was \"publikely sett vpon our meeting house\", posted on the meeting-house door for the town to read, as the custom was. Then Mr. Smith tried to back out. In late April 1640 two letters went to Governor John Winthrop about the trouble: one from Watertown's minister, the Rev. George Phillips, and one from Sarah's uncle William Paine, who called it a quarrel \"betwixt on Smith and my brother Hammond dauter\". Brought before the governor and the colony's treasurer, Smith admitted that \"her father and he did agree vpon portion\", the sum Hammond would settle on the bride.\n\nThe marriage went ahead. The Mr. Smith of the letters was almost certainly Richard Smith, one of the first settlers of Southampton on Long Island, who would go on to found Smithtown and be remembered as Bull Smith. When William Hammond made his will in 1662 he left bequests to \"daughter Sarah Smith\" and to \"Adam Smith, son of daughter, Sarah\". Sarah outlived her husband by sixteen years and died at Smithtown in 1708, leaving her grandson the family blunderbuss and a cow to the minister of Setauket, another Mr. George Phillips."
+  },
+  {
+   "id": "S205",
+   "title": "“Wheeler’s”: how Hauppauge grew up at the springs",
+   "date": "1731–1806",
+   "people": [
+    "I282608065309",
+    "H0270",
+    "H0271",
+    "H0273",
+    "H0274",
+    "H0279",
+    "H0280",
+    "H0283",
+    "M0161"
+   ],
+   "body": "Nobody ever founded Hauppauge. It grew up after about 1731 around the springs at the head of the Nissequogue River, the place the Nissequogue people called Happogs, where three colonial grants met: Bull Smith's Smithtown patent of 1665 on the north, William Nicoll's Islip patent of 1683 on the south and east, and the Winnecomack patent of 1703 on the west.\n\nThe first house, in 1731, was put up by squatters, John Mott and others, on Rip Van Dam's part of the Winnecomack land. The first owner to make his home there was Thomas Wheeler, a grandson of East Hampton's Captain John Wheeler, who came from Smithtown about 1740, the year his first child was born. His brother Timothy followed a few years later. They settled on the Islip side, and their houses gave the place its first name: \"Wheeler's\".\n\nThe land on the Smithtown side belonged to Bull Smith's heirs. It had been the share of his son Daniel, and in the division of 1736 it fell to Daniel's son Daniel 2d, who bought out his sister Deborah and left it to his sons Caleb and Joshua. The Smiths were landlords more than villagers: they built only two houses, Caleb's west of the west brook and Joshua's a little west of Thomas Wheeler's, and the village's own historian called the Wheelers and the Blydenburghs, who bought their land from the Nicolls, \"the rude forefathers of the hamlet\".\n\nWhere the patent ended was argued for a generation. In 1763 commissioners fixed the head of the river at \"the springs by Caleb Smith's\", and when the Smithtown–Islip line was disputed again in 1789 the surveyors differed by about a rod, so the towns took that rod and one on each side and made a road. It is Townline Road, still the hamlet's main street. The side roads took the settlers' names: Wheeler's Road, Caleb's Path, Joshua's Path and the Judge's Lane.\n\nThe early settlers lived by cordwood, cutting their timber, carting it to the Landing on the Nissequogue and sending it by scow to sloops bound for New York. In 1798 Caleb Smith II, Joshua Smith II and Isaac Blydenburgh dammed the headwaters to build the New Mills, whose pond is now in Blydenburgh County Park, and in 1806 Judge Joshua Smith gave the land for the Methodist church, whose churchyard on Townline Road is now Hauppauge Rural Cemetery. The Hauppauge Smiths are John's cousins, not his ancestors; his own line, Job Smith and his son James, held the neighbouring land on the Northeast Branch.",
+   "source": "Hauppauge founders report, 30 Nov 2026 (Wood, A History of Hauppauge, 1920, pp. 9–28, 46; Pelletreau 1898, pp. 385–386 and Land Papers; Town of Islip history)."
   }
  ],
- "generated": "2026-11-15"
+ "generated": "2026-11-30"
 };

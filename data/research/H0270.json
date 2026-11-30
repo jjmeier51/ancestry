@@ -1,15 +1,18 @@
 {
   "id": "H0270",
   "link": {
-    "confidence": "confirmed",
-    "note": "Pelletreau (1898); Wood (1920)."
+    "confidence": "probable",
+    "note": "Pelletreau (1898); Wood (1920). Their own place in the family is documented, but the link to John runs through Bull Smith's line and Keturah Tuttle's parentage (about 80%), so it is probable, not confirmed (capped 30 Nov 2026)."
   },
   "sex": "M",
   "tags": [],
-  "summary": "Brother of Job Smith — John's 9th-great-grand-uncle; founder of the Hauppauge Smith branch.",
+  "summary": "Son of Bull Smith whose land at the head of the Nissequogue River became the Hauppauge Smith estate; John's 9th-great-grand-uncle.",
   "sources": [
     "Pelletreau (1898) pp. 58–59, 236, 248",
-    "Wood, History of Hauppauge (1920) p. 25, https://archive.org/details/historyofhauppau00wood_0"
+    "Wood, History of Hauppauge (1920) p. 25, https://archive.org/details/historyofhauppau00wood_0",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)",
+    "W. S. Pelletreau, Records of the Town of Smithtown (1898): https://archive.org/details/recordsoftownofs00smitrich",
+    "Simeon Wood, A History of Hauppauge, Long Island (1920), pp. 9–28, 46: https://archive.org/details/historyofhauppau00wood_0"
   ],
   "handoff": {
     "section": "3.4 Colonial Long Island, New England and English lines",
@@ -32,6 +35,16 @@
     {
       "date": "2026-10-08",
       "note": "Round 4 (round4 imported) from research/imported/round4/people/H0270.json."
+    },
+    {
+      "date": "2026-11-30",
+      "note": "Confidence changed from confirmed to probable: the badge rates the link to John, which depends on Keturah Tuttle being the daughter of John Tuthill and Temperance Smith."
+    },
+    {
+      "date": "2026-11-30",
+      "note": "Bio written from the Hauppauge founders report (Wood 1920, Pelletreau 1898)."
     }
-  ]
+  ],
+  "bio": "Daniel Smith was one of the sons of Richard \"Bull\" Smith, the patentee of Smithtown, and his wife Sarah Hammond, and a brother of John's 9th-great-grandfather Job Smith. In 1688, when their parents settled land on Job at the Northeast Branch, Job's fifty acres were described as adjoining \"the land in the occupation of Daniel Smith\", so the two brothers farmed side by side at the edge of what became Hauppauge.\n\nDaniel's share of his father's patent lay at the head of the Nissequogue River, at the springs the Indians called Happogs, where the Smithtown patent met the Islip and Winnecomack grants. He died before 1715, and when the Smithtown lands were divided among Bull Smith's grandchildren in 1736 his son Daniel 2d and daughter Deborah drew the Hauppauge land on his right. Daniel 2d bought out his sister and left the estate to his sons Caleb and Joshua, whose houses, the only two the Smiths ever built there, began the Smith side of the hamlet.",
+  "researchNotes": "Pelletreau (1898) pp. 56–59 (1688 deed to Job, bounded by 'the land in the occupation of Daniel Smith'), 236, 248; Pelletreau pp. 311ff (10 Apr 1736: land laid out to Daniel Smith 2d 'on the right of his late father Daniel Smith', incl. 493 acres at the head of the river adjoining the Islip line). Wood (1920) p. 25: the Hauppauge land fell to Daniel 2d and his sister Deborah; he bought her out. Death 'BEF 1715' from the compiled sources."
 }

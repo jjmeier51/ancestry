@@ -37,8 +37,13 @@
   "sources": [
     "[R4-S1] W. S. Pelletreau (ed.), Records of the Town of Smithtown (1898), Google scan (archive.org full text; used where the other scan's OCR drops text), App. p. 466 (secondary) https://archive.org/details/recordstownsmit00pellgoog",
     "[R4-S2] W. S. Pelletreau (ed.), Records of the Town of Smithtown (1898), Appendix (archive.org full text, scans recordsoftownofs00smitrich and recordstownsmit00pellgoog), App. p. 491 (secondary) https://archive.org/details/recordsoftownofs00smitrich",
-    "[R4-S3] Wikipedia, 'J. Lawrence Smith (New York politician)' (intro via MediaWiki API) (secondary) https://en.wikipedia.org/wiki/J._Lawrence_Smith_(New_York_politician)"
+    "[R4-S3] Wikipedia, 'J. Lawrence Smith (New York politician)' (intro via MediaWiki API) (secondary) https://en.wikipedia.org/wiki/J._Lawrence_Smith_(New_York_politician)",
+    "Simeon Wood, A History of Hauppauge, Long Island (1920), pp. 9–28, 46: https://archive.org/details/historyofhauppau00wood_0",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)"
   ],
   "researchNotes": "Daughter of Henry Nicoll and Elizabeth Woodhull, daughter of Gen. Nathaniel Woodhull ([R4-S1], [R4-S2]): Bull Smith -> Richard 2d -> Sarah (m. Nathaniel Woodhull) -> Gen. Nathaniel -> Elizabeth -> Eliza, 5 generations: 4th cousin 7 times removed. After Henry Nicoll's death her mother became the third wife of Gen. John Smith, the U.S. Senator, who thus became Eliza's stepfather ([R4-S2]). She married Richard Smith 5th; their son was Judge J. Lawrence Smith.",
-  "summary": "Granddaughter of Gen. Nathaniel Woodhull and mother of Judge J. Lawrence Smith; John's 4th cousin 7 times removed through Bull Smith."
+  "summary": "Granddaughter of Gen. Nathaniel Woodhull and mother of Judge J. Lawrence Smith; John's 4th cousin 7 times removed through Bull Smith.",
+  "funFacts": [
+    "Her Nicoll forebear William Nicoll (1657–1723) bought the Islip side of Hauppauge from the Secatogue sachem Winnequaheagh in 1683, so the Nicolls were the hamlet's landlords on the south side of Townline Road."
+  ]
 }

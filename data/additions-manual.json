@@ -1522,6 +1522,25 @@
         "date": "1894-01-20",
         "place": "Luzerne County, Pennsylvania, USA"
       }
+    },
+    {
+      "id": "M0160",
+      "given": "Joshua",
+      "surname": "Horton",
+      "sex": "M",
+      "birth": {
+        "date": "1643"
+      },
+      "death": {
+        "date": "1729",
+        "place": "Southold, Suffolk County, New York, USA"
+      }
+    },
+    {
+      "id": "M0161",
+      "given": "Mary",
+      "surname": "Wheeler",
+      "sex": "F"
     }
   ],
   "families": [
@@ -2007,6 +2026,15 @@
         "date": "1871-03-18"
       },
       "children": []
+    },
+    {
+      "id": "MF0062",
+      "husband": "M0160",
+      "wife": "M0161",
+      "marriage": {
+        "date": "ABT 1669"
+      },
+      "children": []
     }
   ],
   "familyUpdates": [
@@ -2214,6 +2242,13 @@
       "reason": "Pelletreau (1898) App. p. 478 and the deed of 30 Aug 1688: Job Smith 2d (b. 9 Mar 1679) was a son of Job Smith and Elizabeth Thompson; his daughter Anna married Ebenezer Smith.",
       "addChildren": [
         "H0473"
+      ]
+    },
+    {
+      "id": "HF0122",
+      "reason": "Horton Genealogy (1876) and WikiTree Horton-476: Joshua Horton (1643–1729) was a son of Barnabas Horton of Southold.",
+      "addChildren": [
+        "M0160"
       ]
     }
   ],

@@ -1,8 +1,8 @@
 {
   "id": "H0306",
   "link": {
-    "confidence": "confirmed",
-    "note": "Pelletreau App. pp. 480–481; Lawrence (1858)."
+    "confidence": "probable",
+    "note": "Pelletreau App. pp. 480–481; Lawrence (1858). Their own place in the family is documented, but the link to John runs through Bull Smith's line and Keturah Tuttle's parentage (about 80%), so it is probable, not confirmed (capped 30 Nov 2026)."
   },
   "sex": "F",
   "aka": [
@@ -16,7 +16,8 @@
   "sources": [
     "Pelletreau (1898) App. pp. 480–481",
     "jrm Needham I2515",
-    "Lawrence, Historical Genealogy of the Lawrence Family (1858), https://archive.org/details/historicalgeneal00lawr"
+    "Lawrence, Historical Genealogy of the Lawrence Family (1858), https://archive.org/details/historicalgeneal00lawr",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)"
   ],
   "handoff": {
     "section": "3.4 Colonial Long Island, New England and English lines",
@@ -43,6 +44,10 @@
     {
       "date": "2026-10-08",
       "note": "About text rewritten as narrative; the earlier research-note text is kept under Evidence notes."
+    },
+    {
+      "date": "2026-11-30",
+      "note": "Confidence changed from confirmed to probable: the badge rates the link to John, which depends on Keturah Tuttle being the daughter of John Tuthill and Temperance Smith."
     }
   ],
   "researchNotes": "Her first husband William Lawrence came on the Planter in 1635 with his stepfather John Tuttell; his estate was £2,021, his sword, plate and personal effects appraised separately at a high figure. Her prenuptial agreement with Gov. Carteret (1681) kept Tew's Neck for her Lawrence sons; she had no Carteret children. Col. Townley came over with Virginia Gov. Lord Howard of Effingham in 1683. Carteret and Townley are in-laws only. Ancestress of the Flushing Lawrence cousins."

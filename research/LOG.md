@@ -4,6 +4,35 @@ Newest entries at the top. Every research session adds an entry: date, what
 was asked, what was searched, what was found (with sources), what was ruled
 out, and next steps. Person ids refer to `data/tree.json`.
 
+## 2026-11-30 — Hauppauge founders and relationship check
+
+- Input: John's report "How Hauppauge was founded, who founded it, and how
+  Johnny is related" (copy: `research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md`;
+  Wood 1920, Pelletreau 1898, Town of Islip).
+- New story `S205` ("Wheeler's": how Hauppauge grew up): three grants at the
+  springs, John Mott's 1731 house, Thomas Wheeler c.1740 as first resident,
+  the two Smith houses, the 1763 boundary "by Caleb Smith's", Townline Road
+  from the 1789 dispute, the road names, cordwood, New Mills 1798, Methodist
+  church 1806.
+- Bio written for Daniel Smith, son of Bull (`H0270`); details added to Caleb
+  I, Joshua I, Caleb II, Daniel 2d, Joseph Blydenburgh (Nicoll purchase).
+- Joseph Blydenburgh (1732–1833) resolved as not a blood relative (Wood
+  p. 28). Isaac Blydenburgh `M0062` possible → probable (4C7R via Deborah
+  Smith Blydenburgh). Wheelers: no blood tie; in-law tie via Joshua Horton
+  (`M0160`, son of Barnabas, added) and Mary Wheeler (`M0161`, possible;
+  Horton Genealogy 1876 says Mary Tuthill). William Nicoll not a blood
+  relative (fun fact on Eliza Nicoll).
+- Confidence fix (John's question of 29 Nov): 17 relatives on the Long
+  Island side were rated confirmed although their link to John runs through
+  Keturah's parentage; all capped at probable (Daniel and Richard Smith,
+  sons of Bull; Daniel 2d; Caleb I and II; Joshua I; Ebenezer and Anna Smith;
+  Job 2d; Elizabeth Smith; Temperance Platt; Thomas Hammond & Rose Trippe;
+  the Henry and James Tuthills; William Wells).
+- Open: Wheeler wills (Thomas d. 1783, Timothy d. 1784; NYHS Abstracts
+  vols. 12–14) for the wives (online "Mary Smith" for Timothy is unproven);
+  Joshua Horton's wife (Southold records). The Lake Ronkonkoma Smiths of
+  Hauppauge (James, Alexander) are a different family from Bull Smith's.
+
 ## 2026-11-15 — Keturah/Smith-line notes, DAR sheets, deeds
 
 - Inputs from John: the notes "Keturah Tuttle/Tuthill: is she the daughter of

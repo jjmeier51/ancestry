@@ -1,8 +1,8 @@
 {
   "id": "H0276",
   "link": {
-    "confidence": "confirmed",
-    "note": "Will abstract (Pelletreau p. 46). Ruled out as Temperance Tuttle's father."
+    "confidence": "probable",
+    "note": "Will abstract (Pelletreau p. 46). Ruled out as Temperance Tuttle's father. Their own place in the family is documented, but the link to John runs through Bull Smith's line and Keturah Tuttle's parentage (about 80%), so it is probable, not confirmed (capped 30 Nov 2026)."
   },
   "sex": "M",
   "aka": [
@@ -13,7 +13,8 @@
   "bio": "Ebenezer Smith was born on 20 February 1712, the son of Richard Smith 2d and a grandson of Bull Smith. The family record of his father's children gives the event in the words of the time: 'Ebenezer Smith Sun of Richard Smith was borne ye twentieth Day of February about 2 o'clock in the afternoone In the yeare of our Lord 1712.'\n\nHe married Anna, a daughter of Job Smith 2d, and their children were Richard 4th, Phineas, who was lost at sea, Temperance, who married Jonas Platt, Hannah, who married Joshua Smith 1st, and Anna, who married Rev. William Dodge. His will, dated 25 July 1747 and proved in January 1748, left £100 to each of his daughters Temperance, Anna and Hannah when they came of age. His widow Anna married Zephaniah Platt. His homestead passed down the male line and was still held by his descendants in 1898 as the 'Dick 'Nezer Place'.\n\nThrough his son Richard 4th he was the great-grandfather of Judge J. Lawrence Smith. He is John's 1st cousin 10 times removed through Bull Smith. He was once thought a possible father of the Temperance Tuttle in John's own line, but that has been ruled out.",
   "sources": [
     "Pelletreau (1898) pp. 46, 465, 472, 475",
-    "[R4-S1] W. S. Pelletreau (ed.), Records of the Town of Smithtown (1898), Appendix (archive.org full text, scans recordsoftownofs00smitrich and recordstownsmit00pellgoog), App. pp. 465-466 (secondary) https://archive.org/details/recordsoftownofs00smitrich"
+    "[R4-S1] W. S. Pelletreau (ed.), Records of the Town of Smithtown (1898), Appendix (archive.org full text, scans recordsoftownofs00smitrich and recordstownsmit00pellgoog), App. pp. 465-466 (secondary) https://archive.org/details/recordsoftownofs00smitrich",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)"
   ],
   "handoff": {
     "section": "3.4 Colonial Long Island, New England and English lines",
@@ -36,6 +37,10 @@
     {
       "date": "2026-10-08",
       "note": "About text rewritten as narrative; the earlier research-note text is kept under Evidence notes."
+    },
+    {
+      "date": "2026-11-30",
+      "note": "Confidence changed from confirmed to probable: the badge rates the link to John, which depends on Keturah Tuttle being the daughter of John Tuthill and Temperance Smith."
     }
   ],
   "birth": {

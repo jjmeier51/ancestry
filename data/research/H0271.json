@@ -1,17 +1,19 @@
 {
   "id": "H0271",
   "link": {
-    "confidence": "confirmed",
-    "note": "Pelletreau land lay-outs and will."
+    "confidence": "probable",
+    "note": "Pelletreau land lay-outs and will. Their own place in the family is documented, but the link to John runs through Bull Smith's line and Keturah Tuttle's parentage (about 80%), so it is probable, not confirmed (capped 30 Nov 2026)."
   },
   "sex": "M",
   "tags": [],
   "summary": "Master of the Hauppauge estate at Smithtown and first cousin of John's 8th-great-grandfather James Smith; John's 1st cousin 10 times removed.",
-  "bio": "Daniel Smith, born in 1691, was John's 1st cousin 10 times removed and a first cousin of John's 8th-great-grandfather James Smith, whose land bordered his. When Smithtown was divided among Bull Smith's heirs, the Hauppauge land fell to Daniel and his sister Deborah; he bought out her share and left the estate to his sons Caleb and Joshua. On 10 April 1736 he received land on the right of his late father Daniel Smith, including 493 acres at the head of the river adjoining the Islip line, and his unexecuted will gave his fourth son Joshua the Hauppauge Neck, 893 acres bounded south by the Islip line, west by the river and north by the north-east branch.\n\nHe married Hannah Brewster (1698-1761), which is why the family name Joshua Brewster Smith arose; whether she belonged to the same Brewster family as John Thompson's supposed wife is unproven. Their children were Daniel (1720-1795), Obadiah (1722-1794), Caleb (1724-1800), Ruth (born 1726, who married Job Smith 2d), Deborah (born 1729, second wife of Epenetus Smith 1st), Joshua (born 1732), Mary (born 1735, who married Judge William Smith and was the mother of Senator and General John Smith) and Micah (born 1739). Through his son Obadiah he was the grandfather of Mary Smith, wife of the Culper spy Abraham Woodhull.\n\nHis second wife was Tabitha Floyd, sister of William Floyd, the signer of the Declaration of Independence; after Daniel's death on 13 January 1763 she married Daniel Reeve and died on 27 May 1812 aged 78.",
+  "bio": "Daniel Smith, born in 1691, was John's 1st cousin 10 times removed and a first cousin of John's 8th-great-grandfather James Smith, whose land bordered his. When Smithtown was divided among Bull Smith's heirs, the Hauppauge land, at the springs where the Smithtown, Islip and Winnecomack grants met, fell to Daniel and his sister Deborah; he bought out her share and left the estate to his sons Caleb and Joshua. On 10 April 1736 he received land on the right of his late father Daniel Smith, including 493 acres at the head of the river adjoining the Islip line, and his unexecuted will gave his fourth son Joshua the Hauppauge Neck, 893 acres bounded south by the Islip line, west by the river and north by the north-east branch.\n\nHe married Hannah Brewster (1698-1761), which is why the family name Joshua Brewster Smith arose; whether she belonged to the same Brewster family as John Thompson's supposed wife is unproven. Their children were Daniel (1720-1795), Obadiah (1722-1794), Caleb (1724-1800), Ruth (born 1726, who married Job Smith 2d), Deborah (born 1729, second wife of Epenetus Smith 1st), Joshua (born 1732), Mary (born 1735, who married Judge William Smith and was the mother of Senator and General John Smith) and Micah (born 1739). Through his son Obadiah he was the grandfather of Mary Smith, wife of the Culper spy Abraham Woodhull.\n\nHis second wife was Tabitha Floyd, sister of William Floyd, the signer of the Declaration of Independence; after Daniel's death on 13 January 1763 she married Daniel Reeve and died on 27 May 1812 aged 78.",
   "sources": [
     "Pelletreau (1898) pp. 236, 248, 359–363; App. pp. 476–478",
     "Wood (1920) p. 25",
-    "[R4-S1] W. S. Pelletreau (ed.), Records of the Town of Smithtown (1898), Appendix (archive.org full text, scans recordsoftownofs00smitrich and recordstownsmit00pellgoog), App. pp. 476-477 (secondary) https://archive.org/details/recordsoftownofs00smitrich"
+    "[R4-S1] W. S. Pelletreau (ed.), Records of the Town of Smithtown (1898), Appendix (archive.org full text, scans recordsoftownofs00smitrich and recordstownsmit00pellgoog), App. pp. 476-477 (secondary) https://archive.org/details/recordsoftownofs00smitrich",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)",
+    "Simeon Wood, A History of Hauppauge, Long Island (1920), pp. 9–28, 46: https://archive.org/details/historyofhauppau00wood_0"
   ],
   "handoff": {
     "section": "3.4 Colonial Long Island, New England and English lines",
@@ -34,6 +36,10 @@
     {
       "date": "2026-10-08",
       "note": "About text rewritten as narrative; the earlier research-note text is kept under Evidence notes."
+    },
+    {
+      "date": "2026-11-30",
+      "note": "Confidence changed from confirmed to probable: the badge rates the link to John, which depends on Keturah Tuttle being the daughter of John Tuthill and Temperance Smith."
     }
   ],
   "media": [

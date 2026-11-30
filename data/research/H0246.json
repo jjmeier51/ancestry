@@ -1,8 +1,8 @@
 {
   "id": "H0246",
   "link": {
-    "confidence": "confirmed",
-    "note": "Baptism (Norfolk RO PD 281/1) and will (Akerly pp. 3–4) confirmed."
+    "confidence": "probable",
+    "note": "Baptism (Norfolk RO PD 281/1) and will (Akerly pp. 3–4) confirmed. Their own place in the family is documented, but the link to John runs through Bull Smith's line and Keturah Tuttle's parentage (about 80%), so it is probable, not confirmed (capped 30 Nov 2026)."
   },
   "sex": "M",
   "aka": [
@@ -14,7 +14,8 @@
   "sources": [
     "Norfolk RO PD 281/1",
     "Akerly (1898) pp. 3–4",
-    "WikiTree Tuthill-60, https://www.wikitree.com/wiki/Tuthill-60"
+    "WikiTree Tuthill-60, https://www.wikitree.com/wiki/Tuthill-60",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)"
   ],
   "handoff": {
     "section": "3.4 Colonial Long Island, New England and English lines",
@@ -41,6 +42,10 @@
     {
       "date": "2026-10-08",
       "note": "About text rewritten as narrative; the earlier research-note text is kept under Evidence notes."
+    },
+    {
+      "date": "2026-11-30",
+      "note": "Confidence changed from confirmed to probable: the badge rates the link to John, which depends on Keturah Tuttle being the daughter of John Tuthill and Temperance Smith."
     }
   ],
   "media": [

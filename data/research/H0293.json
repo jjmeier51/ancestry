@@ -1,8 +1,8 @@
 {
   "id": "H0293",
   "link": {
-    "confidence": "confirmed",
-    "note": "Pelletreau; Gardiner 1890."
+    "confidence": "probable",
+    "note": "Pelletreau; Gardiner 1890. Their own place in the family is documented, but the link to John runs through Bull Smith's line and Keturah Tuttle's parentage (about 80%), so it is probable, not confirmed (capped 30 Nov 2026)."
   },
   "sex": "M",
   "tags": [],
@@ -10,7 +10,8 @@
   "bio": "Richard Smith was a son of Bull Smith, the founder of Smithtown, and his wife Sarah Hammond, and is John's 9th-great-grand-uncle. His eldest son inherited the blunderbuss known in the family as \"Old Crib\" that had belonged to Richard's mother, Sarah Hammond.\n\nThrough his daughter Sarah he was a grandfather of General Nathaniel Woodhull, and through his son Nathaniel a grandfather of Mary Smith Gardiner. His descendants include the Woodhull, Gardiner and Tyler, Bailey and J. Lawrence Smith cousins of John's family.",
   "sources": [
     "Pelletreau (1898)",
-    "Gardiner (1890)"
+    "Gardiner (1890)",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)"
   ],
   "handoff": {
     "section": "3.4 Colonial Long Island, New England and English lines",
@@ -37,6 +38,10 @@
     {
       "date": "2026-10-08",
       "note": "About text rewritten as narrative; the earlier research-note text is kept under Evidence notes."
+    },
+    {
+      "date": "2026-11-30",
+      "note": "Confidence changed from confirmed to probable: the badge rates the link to John, which depends on Keturah Tuttle being the daughter of John Tuthill and Temperance Smith."
     }
   ],
   "researchNotes": "His eldest son inherited his mother Sarah Hammond's blunderbuss 'Old Crib'. Grandchildren include Gen. Nathaniel Woodhull (via Sarah) and Mary Smith Gardiner (via Nathaniel)."

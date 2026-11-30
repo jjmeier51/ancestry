@@ -1,0 +1,23 @@
+{
+  "id": "M0161",
+  "manual": true,
+  "link": {
+    "confidence": "possible",
+    "note": "Wife of Joshua Horton per WikiTree Horton-476 and Wood (1920, as 'Josiah Horton'); the Horton Genealogy (1876) names Joshua's wife Mary Tuthill instead. Related to John by marriage only."
+  },
+  "summary": "Daughter of Thomas and Alice Wheeler and probably the wife of Joshua Horton of Southold; great-aunt of Thomas and Timothy Wheeler, the first settlers of Hauppauge.",
+  "bio": "Mary Wheeler was a daughter of Thomas Wheeler of New Haven, who died about 1640, and his wife Alice, who took the children to Southampton on Long Island and married Josiah Stanborough there; her sister married Francis Sayre of Southampton. About 1669 Mary probably married Joshua Horton of Southold, a son of Barnabas Horton.\n\nHer brother John Wheeler became a militia captain, justice and supervisor of East Hampton. His son Thomas sold the East Hampton house in 1724 and moved to Smithtown, and Thomas's sons Thomas (1710–1783) and Timothy (1713–1784) settled on the Islip side of Hauppauge about 1740. Their houses gave the place its first name, \"Wheeler's\", and Thomas is remembered as Hauppauge's first resident.",
+  "sources": [
+    "Simeon Wood, A History of Hauppauge, Long Island (1920), pp. 9–28, 46: https://archive.org/details/historyofhauppau00wood_0",
+    "WikiTree Horton-476: https://www.wikitree.com/wiki/Horton-476",
+    "WikiTree Wheeler-15565 (John Wheeler): https://www.wikitree.com/wiki/Wheeler-15565",
+    "WeRelate, Josiah Stanborough (1661 will names wife 'Alce'): https://www.werelate.org/wiki/Person:Josiah_Stanborough_%282%29",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)"
+  ],
+  "researchLog": [
+    {
+      "date": "2026-11-30",
+      "note": "Added from the Hauppauge founders report; marriage to Joshua Horton possible (conflicting sources)."
+    }
+  ]
+}

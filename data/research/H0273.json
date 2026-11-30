@@ -1,17 +1,19 @@
 {
   "id": "H0273",
   "link": {
-    "confidence": "confirmed",
-    "note": "Pelletreau; Wood."
+    "confidence": "probable",
+    "note": "Pelletreau; Wood. Their own place in the family is documented, but the link to John runs through Bull Smith's line and Keturah Tuttle's parentage (about 80%), so it is probable, not confirmed (capped 30 Nov 2026)."
   },
   "sex": "M",
   "tags": [],
   "summary": "Co-heir of Hauppauge and a 'sturdy patriot' who refused the oath to the King during the British occupation of Long Island; John's 2nd cousin 9 times removed.",
-  "bio": "Caleb Smith I was born on 25 June 1724, a great-grandson of Bull Smith through Daniel Smith and Daniel 2d, and one of the co-heirs of Hauppauge. He married on 3 March 1755. The farm known as the 'Caleb place' at Hauppauge is credited to him.\n\nDuring the British occupation of Long Island in the Revolution he was remembered as 'a sturdy patriot' who refused to take the oath of allegiance to the King, although many of his kinsmen signed it. He died on 23 October 1800.",
+  "bio": "Caleb Smith I was born on 25 June 1724, a great-grandson of Bull Smith through Daniel Smith and Daniel 2d, and one of the co-heirs of Hauppauge. He married on 3 March 1755. The farm known as the 'Caleb place' at Hauppauge is credited to him, and his house west of the west brook was one of only two the Smiths built in the hamlet. The track to it was remembered as Caleb's Path, and in 1763, after a long dispute over where the Smithtown patent ended, commissioners fixed the head of the Nissequogue River at \"the springs by Caleb Smith's\".\n\nDuring the British occupation of Long Island in the Revolution he was remembered as 'a sturdy patriot' who refused to take the oath of allegiance to the King, although many of his kinsmen signed it. He died on 23 October 1800.",
   "sources": [
     "Wood (1920) pp. 25–26",
     "Pelletreau (1898)",
-    "[R4-S1] W. S. Pelletreau (ed.), Records of the Town of Smithtown (1898), Appendix (archive.org full text, scans recordsoftownofs00smitrich and recordstownsmit00pellgoog), App. pp. 476-477, 491 (secondary) https://archive.org/details/recordsoftownofs00smitrich"
+    "[R4-S1] W. S. Pelletreau (ed.), Records of the Town of Smithtown (1898), Appendix (archive.org full text, scans recordsoftownofs00smitrich and recordstownsmit00pellgoog), App. pp. 476-477, 491 (secondary) https://archive.org/details/recordsoftownofs00smitrich",
+    "Research report 'How Hauppauge was founded, who founded it, and how Johnny is related' (30 Nov 2026, uploaded by John; copy in research/imported/Hauppauge_Founders_and_Relation_Report_2026-11.md)",
+    "Simeon Wood, A History of Hauppauge, Long Island (1920), pp. 9–28, 46: https://archive.org/details/historyofhauppau00wood_0"
   ],
   "handoff": {
     "section": "3.4 Colonial Long Island, New England and English lines",
@@ -34,6 +36,14 @@
     {
       "date": "2026-10-08",
       "note": "About text rewritten as narrative; the earlier research-note text is kept under Evidence notes."
+    },
+    {
+      "date": "2026-11-30",
+      "note": "Confidence changed from confirmed to probable: the badge rates the link to John, which depends on Keturah Tuttle being the daughter of John Tuthill and Temperance Smith."
+    },
+    {
+      "date": "2026-11-30",
+      "note": "Added Caleb's Path and the 1763 boundary at 'the springs by Caleb Smith's' (Wood pp. 14–15, 25–26)."
     }
   ],
   "birth": {
